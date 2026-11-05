@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "Please cite this software when using the experiment code or numerical results."
+title: "Predictive battery dispatch under electricity tariffs"
+type: software
+authors:
+  - family-names: Kim
+    given-names: Yeoneung
+    affiliation: "Department of Industrial Engineering, Yonsei University"
+    email: yeoneung@yonsei.ac.kr
+repository-code: "https://github.com/yeoneung/rvpinn"
+license: MIT

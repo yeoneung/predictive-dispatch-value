@@ -1,0 +1,85 @@
+{
+  "months": [
+    {
+      "month": "2017-01",
+      "n": 2976,
+      "energy_eur": 12383.118622695118,
+      "tariff_eur": 728.6421216437333,
+      "wear_eur": 82.3191937110457,
+      "credit_eur": 7.526413,
+      "total_eur": 13186.553525049898,
+      "exceedance_hours": 112.5,
+      "throughput_kwh": 2195.178498961219,
+      "start_soc": 0.5,
+      "end_soc": 0.9
+    },
+    {
+      "month": "2017-02",
+      "n": 2688,
+      "energy_eur": 11766.245496059211,
+      "tariff_eur": 666.6976171706342,
+      "wear_eur": 89.82365871710526,
+      "credit_eur": 0.0,
+      "total_eur": 12522.76677194695,
+      "exceedance_hours": 97.0,
+      "throughput_kwh": 2395.2975657894735,
+      "start_soc": 0.9,
+      "end_soc": 0.9
+    },
+    {
+      "month": "2017-03",
+      "n": 2972,
+      "energy_eur": 12709.106762764543,
+      "tariff_eur": 631.3197609312247,
+      "wear_eur": 91.69470290858726,
+      "credit_eur": 0.0,
+      "total_eur": 13432.121226604355,
+      "exceedance_hours": 95.5,
+      "throughput_kwh": 2445.192077562327,
+      "start_soc": 0.9,
+      "end_soc": 0.9
+    },
+    {
+      "month": "2017-04",
+      "n": 2880,
+      "energy_eur": 12200.349451898544,
+      "tariff_eur": 709.4453662247936,
+      "wear_eur": 89.72010158414128,
+      "credit_eur": 0.0,
+      "total_eur": 12999.51491970748,
+      "exceedance_hours": 106.25,
+      "throughput_kwh": 2392.5360422437675,
+      "start_soc": 0.9,
+      "end_soc": 0.9
+    },
+    {
+      "month": "2017-05",
+      "n": 2976,
+      "energy_eur": 14011.838159391269,
+      "tariff_eur": 924.0028909141579,
+      "wear_eur": 104.28010313512706,
+      "credit_eur": -3.468877499999997,
+      "total_eur": 15043.590030940553,
+      "exceedance_hours": 137.75,
+      "throughput_kwh": 2780.802750270055,
+      "start_soc": 0.9,
+      "end_soc": 0.7156424581005588
+    }
+  ],
+  "total_eur": 67184.54647424923,
+  "online_seconds": 0.00024040043354034424,
+  "offline_seconds": 0.0,
+  "physical_error": 1.3877787807814457e-17,
+  "mean_online_ms": 1.658849251589458e-05,
+  "amortized_ms": 1.658849251589458e-05,
+  "selection": [
+    {
+      "parameters": [
+        104.0,
+        44.75,
+        0.0
+      ],
+      "selection": "No fitting: charge to G and shave to G"
+    }
+  ]
+}

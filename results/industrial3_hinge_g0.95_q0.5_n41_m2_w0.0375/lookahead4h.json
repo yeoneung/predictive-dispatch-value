@@ -1,0 +1,75 @@
+{
+  "months": [
+    {
+      "month": "2017-01",
+      "n": 2976,
+      "energy_eur": 12342.8109579375,
+      "tariff_eur": 187.42256842098737,
+      "wear_eur": 1.3645546875,
+      "credit_eur": -7.526413,
+      "total_eur": 12539.124494045986,
+      "exceedance_hours": 30.0,
+      "throughput_kwh": 36.388125,
+      "start_soc": 0.5,
+      "end_soc": 0.1
+    },
+    {
+      "month": "2017-02",
+      "n": 2688,
+      "energy_eur": 11739.327932625,
+      "tariff_eur": 194.90666278545115,
+      "wear_eur": 0.8204531249999999,
+      "credit_eur": 0.0,
+      "total_eur": 11935.05504853545,
+      "exceedance_hours": 35.25,
+      "throughput_kwh": 21.878749999999997,
+      "start_soc": 0.1,
+      "end_soc": 0.1
+    },
+    {
+      "month": "2017-03",
+      "n": 2972,
+      "energy_eur": 12681.3752,
+      "tariff_eur": 100.71540671483211,
+      "wear_eur": 0.0,
+      "credit_eur": 0.0,
+      "total_eur": 12782.090606714832,
+      "exceedance_hours": 23.5,
+      "throughput_kwh": 0.0,
+      "start_soc": 0.1,
+      "end_soc": 0.1
+    },
+    {
+      "month": "2017-04",
+      "n": 2880,
+      "energy_eur": 12173.225863375,
+      "tariff_eur": 215.13276135677853,
+      "wear_eur": 0.03567187499999998,
+      "credit_eur": 0.0,
+      "total_eur": 12388.39429660678,
+      "exceedance_hours": 36.25,
+      "throughput_kwh": 0.9512499999999995,
+      "start_soc": 0.1,
+      "end_soc": 0.1
+    },
+    {
+      "month": "2017-05",
+      "n": 2976,
+      "energy_eur": 13984.261410155097,
+      "tariff_eur": 371.86391747003177,
+      "wear_eur": 1.039600472861842,
+      "credit_eur": 0.0,
+      "total_eur": 14357.164928097991,
+      "exceedance_hours": 59.75,
+      "throughput_kwh": 27.722679276315787,
+      "start_soc": 0.1,
+      "end_soc": 0.1
+    }
+  ],
+  "total_eur": 64001.82937400104,
+  "online_seconds": 0.6552103003486991,
+  "offline_seconds": 0.0,
+  "physical_error": 0.0,
+  "mean_online_ms": 0.04521186174087076,
+  "amortized_ms": 0.04521186174087076
+}

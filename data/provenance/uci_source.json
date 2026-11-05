@@ -1,0 +1,21 @@
+{
+  "url": "https://archive.ics.uci.edu/static/public/321/electricityloaddiagrams20112014.zip",
+  "sha256": "f6c4d0e0df12ecdb9ea008dd6eef3518adb52c559d04a9bac2e1b81dcfc8d4e1",
+  "members": [
+    {
+      "filename": "LD2011_2014.txt",
+      "file_size": 710998915,
+      "CRC": 3675467703
+    },
+    {
+      "filename": "__MACOSX/",
+      "file_size": 0,
+      "CRC": 0
+    },
+    {
+      "filename": "__MACOSX/._LD2011_2014.txt",
+      "file_size": 1080,
+      "CRC": 2414550386
+    }
+  ]
+}

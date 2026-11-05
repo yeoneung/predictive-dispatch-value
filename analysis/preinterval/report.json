@@ -1,0 +1,1903 @@
+{
+  "complete": true,
+  "cases": 32,
+  "fine_cases": 16,
+  "quantile_cases": 32,
+  "audited_trajectories": 240,
+  "max_physical_error": 2.842170943040401e-14,
+  "paired": [
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "comparator": "rule",
+      "method": "stochastic",
+      "mean_eur": -53.56552642060836,
+      "total_eur": -749.917369888517,
+      "ci95": [
+        -74.76969910610326,
+        -35.424504629252326
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "comparator": "rule",
+      "method": "deterministic",
+      "mean_eur": -99.47707508822006,
+      "total_eur": -1392.6790512350808,
+      "ci95": [
+        -127.25577843296502,
+        -77.27467202466568
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 4,
+      "winning_sites": 0
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "comparator": "rule",
+      "method": "frozen_dp",
+      "mean_eur": -3.7967728960309484,
+      "total_eur": -53.15482054443328,
+      "ci95": [
+        -14.69207984215927,
+        4.364161396431732
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 6,
+      "winning_sites": 1
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "comparator": "frozen_rule",
+      "method": "stochastic",
+      "mean_eur": -31.51073586673588,
+      "total_eur": -441.15030213430236,
+      "ci95": [
+        -39.179272527727925,
+        -23.94841009890738
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 1,
+      "winning_sites": 0
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "comparator": "frozen_rule",
+      "method": "deterministic",
+      "mean_eur": -77.42228453434758,
+      "total_eur": -1083.9119834808662,
+      "ci95": [
+        -91.28995146700507,
+        -66.97950829637523
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 5,
+      "winning_sites": 0
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "comparator": "frozen_rule",
+      "method": "frozen_dp",
+      "mean_eur": 18.258017657841524,
+      "total_eur": 255.61224720978134,
+      "ci95": [
+        5.720489611374482,
+        32.13742853295984
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 11,
+      "winning_sites": 2
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "comparator": "quantile_rule",
+      "method": "stochastic",
+      "mean_eur": -39.16301914041388,
+      "total_eur": -548.2822679657943,
+      "ci95": [
+        -56.80803282807694,
+        -22.913475515688287
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 3,
+      "winning_sites": 0
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "comparator": "quantile_rule",
+      "method": "deterministic",
+      "mean_eur": -85.07456780802558,
+      "total_eur": -1191.043949312358,
+      "ci95": [
+        -109.08694715010189,
+        -67.57142356231788
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 6,
+      "winning_sites": 0
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "comparator": "quantile_rule",
+      "method": "frozen_dp",
+      "mean_eur": 10.60573438416353,
+      "total_eur": 148.48028137828942,
+      "ci95": [
+        -1.275899713838957,
+        24.59723713220347
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 8,
+      "winning_sites": 2
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "comparator": "rule",
+      "method": "stochastic",
+      "mean_eur": 0.4601471029897896,
+      "total_eur": 6.4420594418570545,
+      "ci95": [
+        0.0977700305675171,
+        0.8457734242374867
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 5,
+      "winning_sites": 2
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "comparator": "rule",
+      "method": "deterministic",
+      "mean_eur": 0.45971625856977233,
+      "total_eur": 6.436027619976812,
+      "ci95": [
+        0.09715650983818185,
+        0.8449971321247999
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 5,
+      "winning_sites": 2
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "comparator": "rule",
+      "method": "frozen_dp",
+      "mean_eur": 0.45977810759138393,
+      "total_eur": 6.436893506279375,
+      "ci95": [
+        0.09721835885979349,
+        0.8450574349208713
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 5,
+      "winning_sites": 2
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "comparator": "frozen_rule",
+      "method": "stochastic",
+      "mean_eur": 0.4601471029897896,
+      "total_eur": 6.4420594418570545,
+      "ci95": [
+        0.0977700305675171,
+        0.8457734242374867
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 5,
+      "winning_sites": 2
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "comparator": "frozen_rule",
+      "method": "deterministic",
+      "mean_eur": 0.45971625856977233,
+      "total_eur": 6.436027619976812,
+      "ci95": [
+        0.09715650983818185,
+        0.8449971321247999
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 5,
+      "winning_sites": 2
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "comparator": "frozen_rule",
+      "method": "frozen_dp",
+      "mean_eur": 0.45977810759138393,
+      "total_eur": 6.436893506279375,
+      "ci95": [
+        0.09721835885979349,
+        0.8450574349208713
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 5,
+      "winning_sites": 2
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "comparator": "quantile_rule",
+      "method": "stochastic",
+      "mean_eur": 0.4601471029897896,
+      "total_eur": 6.4420594418570545,
+      "ci95": [
+        0.0977700305675171,
+        0.8457734242374867
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 5,
+      "winning_sites": 2
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "comparator": "quantile_rule",
+      "method": "deterministic",
+      "mean_eur": 0.45971625856977233,
+      "total_eur": 6.436027619976812,
+      "ci95": [
+        0.09715650983818185,
+        0.8449971321247999
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 5,
+      "winning_sites": 2
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "comparator": "quantile_rule",
+      "method": "frozen_dp",
+      "mean_eur": 0.45977810759138393,
+      "total_eur": 6.436893506279375,
+      "ci95": [
+        0.09721835885979349,
+        0.8450574349208713
+      ],
+      "months": 14,
+      "sites": 2,
+      "winning_months": 5,
+      "winning_sites": 2
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "comparator": "rule",
+      "method": "stochastic",
+      "mean_eur": 190.8144407545573,
+      "total_eur": 8395.835393200521,
+      "ci95": [
+        131.02784338864154,
+        244.1269939072979
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 42,
+      "winning_sites": 7
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "comparator": "rule",
+      "method": "deterministic",
+      "mean_eur": -47.058692174437304,
+      "total_eur": -2070.5824556752414,
+      "ci95": [
+        -122.88144674570533,
+        21.44920946189731
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 31,
+      "winning_sites": 5
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "comparator": "rule",
+      "method": "frozen_dp",
+      "mean_eur": 59.26408162830352,
+      "total_eur": 2607.619591645355,
+      "ci95": [
+        37.7055983558034,
+        82.93781323029418
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 36,
+      "winning_sites": 6
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "comparator": "frozen_rule",
+      "method": "stochastic",
+      "mean_eur": 220.93571157499562,
+      "total_eur": 9721.171309299807,
+      "ci95": [
+        156.3748128557496,
+        277.0166977002016
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 42,
+      "winning_sites": 7
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "comparator": "frozen_rule",
+      "method": "deterministic",
+      "mean_eur": -16.937421353999017,
+      "total_eur": -745.2465395759568,
+      "ci95": [
+        -97.31874582375376,
+        54.86181497340343
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 32,
+      "winning_sites": 5
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "comparator": "frozen_rule",
+      "method": "frozen_dp",
+      "mean_eur": 89.3853524487418,
+      "total_eur": 3932.9555077446394,
+      "ci95": [
+        76.34845467964942,
+        102.74987033735215
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 37,
+      "winning_sites": 6
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "comparator": "quantile_rule",
+      "method": "stochastic",
+      "mean_eur": 127.30265751940206,
+      "total_eur": 5601.316930853691,
+      "ci95": [
+        108.97527099951905,
+        146.01803980119132
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 43,
+      "winning_sites": 7
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "comparator": "quantile_rule",
+      "method": "deterministic",
+      "mean_eur": -110.57047540959258,
+      "total_eur": -4865.1009180220735,
+      "ci95": [
+        -163.01962218849695,
+        -62.76453505167593
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 21,
+      "winning_sites": 3
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "comparator": "quantile_rule",
+      "method": "frozen_dp",
+      "mean_eur": -4.247701606851748,
+      "total_eur": -186.89887070147688,
+      "ci95": [
+        -71.65786747814731,
+        65.14096584359011
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 26,
+      "winning_sites": 3
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "comparator": "rule",
+      "method": "stochastic",
+      "mean_eur": -0.24689327294004934,
+      "total_eur": -10.86330400936217,
+      "ci95": [
+        -0.36906990293130476,
+        -0.083673376449589
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "comparator": "rule",
+      "method": "deterministic",
+      "mean_eur": -0.25103896666395253,
+      "total_eur": -11.04571453321391,
+      "ci95": [
+        -0.3817709448415012,
+        -0.08679153992517867
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "comparator": "rule",
+      "method": "frozen_dp",
+      "mean_eur": -0.2411711996739094,
+      "total_eur": -10.611532785652013,
+      "ci95": [
+        -0.3612058540158104,
+        -0.08326278473043561
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "comparator": "frozen_rule",
+      "method": "stochastic",
+      "mean_eur": -0.24689327294004934,
+      "total_eur": -10.86330400936217,
+      "ci95": [
+        -0.36906990293130476,
+        -0.083673376449589
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "comparator": "frozen_rule",
+      "method": "deterministic",
+      "mean_eur": -0.25103896666395253,
+      "total_eur": -11.04571453321391,
+      "ci95": [
+        -0.3817709448415012,
+        -0.08679153992517867
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "comparator": "frozen_rule",
+      "method": "frozen_dp",
+      "mean_eur": -0.2411711996739094,
+      "total_eur": -10.611532785652013,
+      "ci95": [
+        -0.3612058540158104,
+        -0.08326278473043561
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "comparator": "quantile_rule",
+      "method": "stochastic",
+      "mean_eur": -0.24689327294002866,
+      "total_eur": -10.863304009361261,
+      "ci95": [
+        -0.36906990293130426,
+        -0.0836733764495686
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "comparator": "quantile_rule",
+      "method": "deterministic",
+      "mean_eur": -0.25103896666393183,
+      "total_eur": -11.045714533213001,
+      "ci95": [
+        -0.3817709448415007,
+        -0.08679153992516782
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "comparator": "quantile_rule",
+      "method": "frozen_dp",
+      "mean_eur": -0.24117119967388873,
+      "total_eur": -10.611532785651104,
+      "ci95": [
+        -0.36120585401576905,
+        -0.08326278473041468
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "comparator": "rule",
+      "method": "stochastic",
+      "mean_eur": 332.09396060254517,
+      "total_eur": 14612.134266511988,
+      "ci95": [
+        257.6173910308615,
+        407.4869831805925
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 37,
+      "winning_sites": 7
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "comparator": "rule",
+      "method": "deterministic",
+      "mean_eur": 73.05641060420807,
+      "total_eur": 3214.482066585155,
+      "ci95": [
+        -7.746194941736464,
+        148.0389803107451
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 34,
+      "winning_sites": 6
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "comparator": "rule",
+      "method": "frozen_dp",
+      "mean_eur": 207.44326166816535,
+      "total_eur": 9127.503513399275,
+      "ci95": [
+        162.38688166856363,
+        256.8419215856212
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 38,
+      "winning_sites": 7
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "comparator": "frozen_rule",
+      "method": "stochastic",
+      "mean_eur": 336.4661990602965,
+      "total_eur": 14804.512758653047,
+      "ci95": [
+        262.61675378808906,
+        401.80335521977656
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 39,
+      "winning_sites": 7
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "comparator": "frozen_rule",
+      "method": "deterministic",
+      "mean_eur": 77.42864906195945,
+      "total_eur": 3406.8605587262155,
+      "ci95": [
+        -12.279749199771944,
+        156.14373617413406
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 35,
+      "winning_sites": 6
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "comparator": "frozen_rule",
+      "method": "frozen_dp",
+      "mean_eur": 211.81550012591669,
+      "total_eur": 9319.882005540334,
+      "ci95": [
+        183.41528625497858,
+        240.63016663251761
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 40,
+      "winning_sites": 7
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "comparator": "quantile_rule",
+      "method": "stochastic",
+      "mean_eur": 183.60767372568978,
+      "total_eur": 8078.737643930351,
+      "ci95": [
+        163.6419694757038,
+        204.29710275135247
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 44,
+      "winning_sites": 7
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "comparator": "quantile_rule",
+      "method": "deterministic",
+      "mean_eur": -75.42987627264732,
+      "total_eur": -3318.914555996482,
+      "ci95": [
+        -121.66903304400894,
+        -31.917252103347888
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 24,
+      "winning_sites": 4
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "comparator": "quantile_rule",
+      "method": "frozen_dp",
+      "mean_eur": 58.956974791309946,
+      "total_eur": 2594.1068908176376,
+      "ci95": [
+        -7.346724363619284,
+        129.12850181741376
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 27,
+      "winning_sites": 5
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "comparator": "rule",
+      "method": "stochastic",
+      "mean_eur": -0.44082172695708527,
+      "total_eur": -19.39615598611175,
+      "ci95": [
+        -0.6598842737129998,
+        -0.1530145047082242
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "comparator": "rule",
+      "method": "deterministic",
+      "mean_eur": -0.3885983739680922,
+      "total_eur": -17.098328454596057,
+      "ci95": [
+        -0.5814653802124496,
+        -0.1298510537095437
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "comparator": "rule",
+      "method": "frozen_dp",
+      "mean_eur": -0.44125870497026454,
+      "total_eur": -19.41538301869164,
+      "ci95": [
+        -0.6581424274278918,
+        -0.15563030701969227
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "comparator": "frozen_rule",
+      "method": "stochastic",
+      "mean_eur": -0.44082172695708527,
+      "total_eur": -19.39615598611175,
+      "ci95": [
+        -0.6598842737129998,
+        -0.1530145047082242
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "comparator": "frozen_rule",
+      "method": "deterministic",
+      "mean_eur": -0.3885983739680922,
+      "total_eur": -17.098328454596057,
+      "ci95": [
+        -0.5814653802124496,
+        -0.1298510537095437
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "comparator": "frozen_rule",
+      "method": "frozen_dp",
+      "mean_eur": -0.44125870497026454,
+      "total_eur": -19.41538301869164,
+      "ci95": [
+        -0.6581424274278918,
+        -0.15563030701969227
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "comparator": "quantile_rule",
+      "method": "stochastic",
+      "mean_eur": -0.4408217269570749,
+      "total_eur": -19.396155986111296,
+      "ci95": [
+        -0.6598842737129792,
+        -0.15301450470820407
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "comparator": "quantile_rule",
+      "method": "deterministic",
+      "mean_eur": -0.3885983739680819,
+      "total_eur": -17.098328454595602,
+      "ci95": [
+        -0.5814653802124496,
+        -0.12985105370953337
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "comparator": "quantile_rule",
+      "method": "frozen_dp",
+      "mean_eur": -0.44125870497025416,
+      "total_eur": -19.415383018691184,
+      "ci95": [
+        -0.6581424274278811,
+        -0.1556303070196716
+      ],
+      "months": 44,
+      "sites": 7,
+      "winning_months": 0,
+      "winning_sites": 0
+    }
+  ],
+  "cycle_revaluation": [
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": -44.17859484708294
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -38.32954210207078
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -53.54714444174273
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -39.167087173452146
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -72.28424363105712
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -40.84217731620759
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": -42.643206840081675
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -39.12199308668122
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -50.47636842774019
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -40.751989142671974
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -66.142691603051
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -44.011981254649335
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": -41.45028807789952
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -38.99254572657914
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -48.09053090337277
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -40.493094422466775
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -61.37101655432447
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -43.49419181424518
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": 1.2512492453190913
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 1.2512492453190913
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": 0.46997953479460974
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 0.46997953479460974
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -1.0925598862585113
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -1.0925598862585113
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": 1.4015236144374026
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 1.4015236144374026
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": 0.770528273029153
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 0.770528273029153
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.4914624097873457
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.4914624097873457
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": 1.51367480844991
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 1.51367480844991
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": 0.9948306610520896
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 0.9948306610520896
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.04285763374043329
+    },
+    {
+      "regime": "dayahead",
+      "spread": 0.0,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.04285763374043329
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": 239.46565547690525
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 150.18686021395843
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": 190.9336493558155
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 127.35608722635715
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": 93.86963711363866
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 81.69454125114399
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": 243.03026052780544
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 149.61399578945236
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": 198.06285945761854
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 126.2103583773397
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": 108.12805731724471
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 79.40308355311704
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": 246.6771897342617
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 150.61124734391606
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": 205.35671787053104
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 128.20486148626185
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": 122.71577414306707
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 83.39208977096132
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.33750011971146293
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.33750011971146293
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.24713108618479138
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.24713108618479138
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.0663930191340941
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.0663930191340941
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.39076927247383125
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.39076927247383125
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.353669391709528
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.353669391709528
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.27946963017827575
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.27946963017827575
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.4133528074493039
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.4133528074493039
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.39883646165782755
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.39883646165782755
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.36980377008281223
+    },
+    {
+      "regime": "tou",
+      "spread": 0.2,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.36980377008281223
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": 357.80861416141056
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 193.02317160398127
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": 332.1569534863467
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 183.63199722173158
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": 280.8536321362163
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 1.0,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 164.84964845723218
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": 357.6601017672669
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 191.38458623881823
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": 331.8599286980567
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 180.35482649139752
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": 280.2595825596416
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 1.5,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 158.29530699656672
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": 358.2453186910425
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 191.10694420856782
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": 333.0303625456132
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 179.79954243090734
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": 282.6004502547492
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "hinge",
+      "exponent": 2.0,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": 157.1847388755784
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.5226363951514941
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.5226363951514941
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.44103646361988713
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.44103646361988713
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.2778366005566733
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 1.0,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.2778366005566733
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.5692813596185509
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.5692813596185509
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.5343263925540007
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.5343263925540007
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.4644164584249004
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 1.5,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.4644164584249004
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 0.5,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.5901262133239388
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 0.5,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.5901262133239388
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 1.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.5760160999700681
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 1.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.5760160999700681
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 2.0,
+      "comparator": "rule",
+      "saving_eur_per_month": -0.5477958732570353
+    },
+    {
+      "regime": "tou",
+      "spread": 0.3,
+      "tariff": "none",
+      "exponent": 2.0,
+      "scale": 2.0,
+      "comparator": "quantile_rule",
+      "saving_eur_per_month": -0.5477958732570353
+    }
+  ],
+  "interpretation": "Frozen and matched policies are separate; safety limiter is not tariff recourse; existing sites are reused."
+}

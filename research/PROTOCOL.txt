@@ -1,0 +1,40 @@
+Battery dispatch experiment specification
+
+Data: two OPSD measured import sites and five training-quality-selected UCI meters.
+Frozen chronological splits, input hashes and tariff calibration are in data/manifest.json.
+Seven sites cover 44 continuous site-months; repeated cases reuse the same observations.
+
+Reference battery: rated power 0.25 times training p99, rated energy twice rated power.
+Size design: power fractions {0.25,0.5,1.0} times durations {1,2,4} hours.
+Charge/discharge efficiencies 0.95; SOC bounds 0.1 and 0.9; initial SOC 0.5 once.
+No export. SOC carries across all days and months. Running peak resets at billing boundaries.
+Constant base price 0.2213 EUR/kWh; AC throughput cost 0.0375 EUR/kWh.
+Terminal credit 0.2213*0.95*E*(s_end-s_start), reported separately from cash payments.
+
+Tariffs: strict exceedance-duration fee, continuous capped ramp, linear excess-energy
+fee and monthly maximum. Interval thresholds are training quantiles 0.8,0.9,0.95.
+Central threshold is p90; ramp width is 0.1 times threshold. Ramp/excess coefficients
+match no-battery training charges. Intensities are 0.5,1,2 times reference.
+Monthly reference rate is 29.06 EUR/kW/month; a second rate matches training charges.
+Price designs cross TOU spreads 0,0.10,0.20,0.30 EUR/kWh with none/linear-excess charges.
+Historical German prices use the recorded source and a fixed training-mean adder.
+
+Forecast: weekday-quarter-hour profile, 16-step exponentially decaying lag-residual
+correction and eight residual quantile-bin means within 48 weekday/weekend-hour groups.
+Price and monthly fits use pooled pre-test history. Rules are selected on past costs.
+Observed-load recourse and pre-interval commands are distinct information settings.
+Pre-interval commands use no current/future realized demand, with a common nonexport limiter.
+
+Control: cached/corrected deterministic and stochastic DP, short-horizon planners,
+tariff/price/reserve/quantile-aware rules, and uncapped LP-MPC where applicable.
+Continuous branchwise action minimization is exact for the interpolated continuation.
+Monthly DP includes running peak with bilinear continuation and branchwise stationary points.
+Price point/stochastic DP and LP-MPC share horizon and forecast; monthly LP has a separate
+24-hour horizon. Full-sequence perfect-information LP/MILP bounds are not causal policies.
+
+Evaluation: all cases and sites; physical and billing audit; paired two-month circular
+block intervals conditional on the observed sites, 4000 replicates, seed 20261104.
+Cycle-depth revaluation uses three depth exponents and three cost multipliers without
+re-optimization. Distinguish available headroom, realized savings and model assumptions.
+Stored design hashes identify records made during computation; this file documents
+the executable design and is not a preregistration claim.

@@ -1,0 +1,75 @@
+{
+  "months": [
+    {
+      "month": "2017-01",
+      "n": 2976,
+      "energy_eur": 12368.817645437672,
+      "tariff_eur": 180.2075958407706,
+      "wear_eur": 35.03286253462604,
+      "credit_eur": 7.526413,
+      "total_eur": 12576.53169081307,
+      "exceedance_hours": 7.5,
+      "throughput_kwh": 934.2096675900277,
+      "start_soc": 0.5,
+      "end_soc": 0.9
+    },
+    {
+      "month": "2017-02",
+      "n": 2688,
+      "energy_eur": 11749.084598289473,
+      "tariff_eur": 183.95158161212632,
+      "wear_eur": 33.08097039473684,
+      "credit_eur": 0.0,
+      "total_eur": 11966.117150296335,
+      "exceedance_hours": 5.75,
+      "throughput_kwh": 882.1592105263157,
+      "start_soc": 0.9,
+      "end_soc": 0.9
+    },
+    {
+      "month": "2017-03",
+      "n": 2972,
+      "energy_eur": 12686.736992490305,
+      "tariff_eur": 75.50736216461254,
+      "wear_eur": 17.728823060941824,
+      "credit_eur": 0.0,
+      "total_eur": 12779.97317771586,
+      "exceedance_hours": 2.25,
+      "throughput_kwh": 472.76861495844867,
+      "start_soc": 0.9,
+      "end_soc": 0.9
+    },
+    {
+      "month": "2017-04",
+      "n": 2880,
+      "energy_eur": 12183.961013732685,
+      "tariff_eur": 205.11641345799686,
+      "wear_eur": 35.53155903739612,
+      "credit_eur": 0.0,
+      "total_eur": 12424.608986228079,
+      "exceedance_hours": 9.0,
+      "throughput_kwh": 947.5082409972299,
+      "start_soc": 0.9,
+      "end_soc": 0.9
+    },
+    {
+      "month": "2017-05",
+      "n": 2976,
+      "energy_eur": 13999.985264248788,
+      "tariff_eur": 527.4650129656563,
+      "wear_eur": 53.030688820117724,
+      "credit_eur": 0.0,
+      "total_eur": 14580.480966034562,
+      "exceedance_hours": 14.25,
+      "throughput_kwh": 1414.151701869806,
+      "start_soc": 0.9,
+      "end_soc": 0.9
+    }
+  ],
+  "total_eur": 64327.711971087905,
+  "online_seconds": 0.0002089003100991249,
+  "offline_seconds": 0.0021251002326607704,
+  "physical_error": 0.0,
+  "mean_online_ms": 1.4414870970130065e-05,
+  "amortized_ms": 0.00016105441227987134
+}

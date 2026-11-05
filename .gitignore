@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+*.nbc
+*.nbi
+.pytest_cache/
+.venv/
+research/.locks/
+data/raw/
+data/opsd/
+*.log
+.env
+*.pem
+*.key
+verification_local/

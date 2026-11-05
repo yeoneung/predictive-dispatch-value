@@ -1,0 +1,425 @@
+{
+  "site": "industrial3",
+  "power_ratio": 1.0,
+  "duration_hours": 1.0,
+  "battery": [
+    179.0,
+    179.0,
+    0.95,
+    0.95,
+    0.1,
+    0.9
+  ],
+  "tariff": "step",
+  "input_sha256": {
+    "train": "dcd2386bcf2b435e3c05aba0d0e67156802bc6a3a5d3f49ef23f97cbe78d76b2",
+    "validation": "544996b0e08788ed609037631e5e0cd6ca61249cfc715448e920265c190bfa7f",
+    "test": "bf61781a398b6575117749cb335aaf0b9727786e773529b9e79b84a0080a4cb5"
+  },
+  "source_sha256": "b2686316f5d07fc7df7c834434809c8e0a25bcc9356d650b90e5bf44432ffbfb",
+  "parameters": [
+    0.0,
+    128.0,
+    12.8,
+    12.79
+  ],
+  "selected": {
+    "parameters": [
+      96.0,
+      89.5,
+      2.0
+    ],
+    "cost_eur": 121137.97412573107
+  },
+  "candidates": [
+    {
+      "parameters": null,
+      "cost_eur": 127833.56561230104
+    },
+    {
+      "parameters": [
+        64.0,
+        179.0,
+        0.0
+      ],
+      "cost_eur": 124247.10324833472
+    },
+    {
+      "parameters": [
+        64.0,
+        44.75,
+        1.0
+      ],
+      "cost_eur": 123445.38778487408
+    },
+    {
+      "parameters": [
+        64.0,
+        89.5,
+        1.0
+      ],
+      "cost_eur": 123905.8086292807
+    },
+    {
+      "parameters": [
+        64.0,
+        179.0,
+        1.0
+      ],
+      "cost_eur": 123912.20362928072
+    },
+    {
+      "parameters": [
+        64.0,
+        1000000000.0,
+        1.0
+      ],
+      "cost_eur": 123912.20362928072
+    },
+    {
+      "parameters": [
+        64.0,
+        44.75,
+        2.0
+      ],
+      "cost_eur": 121680.25084214898
+    },
+    {
+      "parameters": [
+        64.0,
+        89.5,
+        2.0
+      ],
+      "cost_eur": 121292.15283222457
+    },
+    {
+      "parameters": [
+        64.0,
+        179.0,
+        2.0
+      ],
+      "cost_eur": 121294.49514953759
+    },
+    {
+      "parameters": [
+        64.0,
+        1000000000.0,
+        2.0
+      ],
+      "cost_eur": 121294.49514953759
+    },
+    {
+      "parameters": [
+        96.0,
+        179.0,
+        0.0
+      ],
+      "cost_eur": 122687.93971252833
+    },
+    {
+      "parameters": [
+        96.0,
+        44.75,
+        1.0
+      ],
+      "cost_eur": 122104.33352704118
+    },
+    {
+      "parameters": [
+        96.0,
+        89.5,
+        1.0
+      ],
+      "cost_eur": 122459.33798675251
+    },
+    {
+      "parameters": [
+        96.0,
+        179.0,
+        1.0
+      ],
+      "cost_eur": 122462.35530849764
+    },
+    {
+      "parameters": [
+        96.0,
+        1000000000.0,
+        1.0
+      ],
+      "cost_eur": 122462.35530849764
+    },
+    {
+      "parameters": [
+        96.0,
+        44.75,
+        2.0
+      ],
+      "cost_eur": 121654.37692167827
+    },
+    {
+      "parameters": [
+        96.0,
+        89.5,
+        2.0
+      ],
+      "cost_eur": 121137.97412573107
+    },
+    {
+      "parameters": [
+        96.0,
+        179.0,
+        2.0
+      ],
+      "cost_eur": 121139.33833251777
+    },
+    {
+      "parameters": [
+        96.0,
+        1000000000.0,
+        2.0
+      ],
+      "cost_eur": 121139.33833251777
+    },
+    {
+      "parameters": [
+        128.0,
+        179.0,
+        0.0
+      ],
+      "cost_eur": 122627.36687059196
+    },
+    {
+      "parameters": [
+        128.0,
+        44.75,
+        1.0
+      ],
+      "cost_eur": 122044.8283178022
+    },
+    {
+      "parameters": [
+        128.0,
+        89.5,
+        1.0
+      ],
+      "cost_eur": 122407.79052808082
+    },
+    {
+      "parameters": [
+        128.0,
+        179.0,
+        1.0
+      ],
+      "cost_eur": 122410.80784982596
+    },
+    {
+      "parameters": [
+        128.0,
+        1000000000.0,
+        1.0
+      ],
+      "cost_eur": 122410.80784982596
+    },
+    {
+      "parameters": [
+        128.0,
+        44.75,
+        2.0
+      ],
+      "cost_eur": 121661.6803462648
+    },
+    {
+      "parameters": [
+        128.0,
+        89.5,
+        2.0
+      ],
+      "cost_eur": 121142.0727976498
+    },
+    {
+      "parameters": [
+        128.0,
+        179.0,
+        2.0
+      ],
+      "cost_eur": 121143.4370044365
+    },
+    {
+      "parameters": [
+        128.0,
+        1000000000.0,
+        2.0
+      ],
+      "cost_eur": 121143.4370044365
+    }
+  ],
+  "rule": {
+    "months": [
+      {
+        "month": "2017-01",
+        "n": 2976,
+        "energy_eur": 12409.73649972299,
+        "tariff_eur": 54.3575,
+        "wear_eur": 144.16994459833796,
+        "credit_eur": 15.052826,
+        "total_eur": 12593.21111832133,
+        "exceedance_hours": 4.25,
+        "throughput_kwh": 3844.531855955679,
+        "start_soc": 0.5,
+        "end_soc": 0.9
+      },
+      {
+        "month": "2017-02",
+        "n": 2688,
+        "energy_eur": 11783.291218213297,
+        "tariff_eur": 44.76499999999999,
+        "wear_eur": 146.1855176592798,
+        "credit_eur": 0.0,
+        "total_eur": 11974.241735872576,
+        "exceedance_hours": 3.5,
+        "throughput_kwh": 3898.2804709141283,
+        "start_soc": 0.9,
+        "end_soc": 0.9
+      },
+      {
+        "month": "2017-03",
+        "n": 2972,
+        "energy_eur": 12718.802792382272,
+        "tariff_eur": 6.395,
+        "wear_eur": 123.75472645429363,
+        "credit_eur": 0.0,
+        "total_eur": 12848.952518836566,
+        "exceedance_hours": 0.5,
+        "throughput_kwh": 3300.1260387811635,
+        "start_soc": 0.9,
+        "end_soc": 0.9
+      },
+      {
+        "month": "2017-04",
+        "n": 2880,
+        "energy_eur": 12220.06232333795,
+        "tariff_eur": 35.1725,
+        "wear_eur": 154.90091759002772,
+        "credit_eur": 0.0,
+        "total_eur": 12410.135740927979,
+        "exceedance_hours": 2.75,
+        "throughput_kwh": 4130.691135734072,
+        "start_soc": 0.9,
+        "end_soc": 0.9
+      },
+      {
+        "month": "2017-05",
+        "n": 2976,
+        "energy_eur": 14030.01072128199,
+        "tariff_eur": 111.9125,
+        "wear_eur": 228.958446398893,
+        "credit_eur": -22.05094057500599,
+        "total_eur": 14392.932608255887,
+        "exceedance_hours": 8.75,
+        "throughput_kwh": 6105.558570637147,
+        "start_soc": 0.9,
+        "end_soc": 0.3140385180827576
+      }
+    ],
+    "total_eur": 64219.473722214345,
+    "online_seconds": 0.0,
+    "offline_seconds": 0.0,
+    "physical_error": 0.0,
+    "mean_online_ms": 0.0,
+    "amortized_ms": 0.0
+  },
+  "canonical": {
+    "months": [
+      {
+        "month": "2017-01",
+        "n": 2976,
+        "energy_eur": 12399.499766313367,
+        "tariff_eur": 281.38,
+        "wear_eur": 110.32207829813018,
+        "credit_eur": 15.052826,
+        "total_eur": 12776.149018611497,
+        "exceedance_hours": 22.0,
+        "throughput_kwh": 2941.922087950138,
+        "start_soc": 0.5,
+        "end_soc": 0.9
+      },
+      {
+        "month": "2017-02",
+        "n": 2688,
+        "energy_eur": 11774.141749787743,
+        "tariff_eur": 217.42999999999998,
+        "wear_eur": 115.93270442347647,
+        "credit_eur": 0.0,
+        "total_eur": 12107.50445421122,
+        "exceedance_hours": 17.0,
+        "throughput_kwh": 3091.538784626039,
+        "start_soc": 0.9,
+        "end_soc": 0.9
+      },
+      {
+        "month": "2017-03",
+        "n": 2972,
+        "energy_eur": 12717.148136573407,
+        "tariff_eur": 35.1725,
+        "wear_eur": 118.28358968144045,
+        "credit_eur": 0.0,
+        "total_eur": 12870.604226254849,
+        "exceedance_hours": 2.75,
+        "throughput_kwh": 3154.2290581717452,
+        "start_soc": 0.9,
+        "end_soc": 0.9
+      },
+      {
+        "month": "2017-04",
+        "n": 2880,
+        "energy_eur": 12212.633854744807,
+        "tariff_eur": 182.2575,
+        "wear_eur": 130.33860833621884,
+        "credit_eur": 0.0,
+        "total_eur": 12525.229963081025,
+        "exceedance_hours": 14.25,
+        "throughput_kwh": 3475.696222299169,
+        "start_soc": 0.9,
+        "end_soc": 0.9
+      },
+      {
+        "month": "2017-05",
+        "n": 2976,
+        "energy_eur": 14035.036255258998,
+        "tariff_eur": 502.00749999999994,
+        "wear_eur": 168.92715793083343,
+        "credit_eur": 0.0,
+        "total_eur": 14705.97091318983,
+        "exceedance_hours": 39.25,
+        "throughput_kwh": 4504.724211488891,
+        "start_soc": 0.9,
+        "end_soc": 0.9
+      }
+    ],
+    "total_eur": 64985.45857534841,
+    "online_seconds": 0.0,
+    "offline_seconds": 0.0,
+    "physical_error": 1.3877787807814457e-17,
+    "mean_online_ms": 0.0,
+    "amortized_ms": 0.0
+  },
+  "oracle": {
+    "status": 1,
+    "success": false,
+    "seconds": 20.228953999467194,
+    "lower_bound": 64133.820967774576,
+    "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+    "raw_simultaneous_kw": 0.0,
+    "boundary_roundoff_recoveries": 2637,
+    "physical_residual": 4.579669976578771e-15,
+    "solver_incumbent_objective": 64191.22585989972,
+    "solver_gap": 0.046127526046835045,
+    "objective": 64191.225859900565,
+    "recovered_gap_eur": 57.404892125989136
+  },
+  "K_eur": 8.905042736842107,
+  "hinge_condition": false,
+  "headroom_lower_eur": 28.24786231377948,
+  "headroom_upper_eur": 85.65275443976861,
+  "wall_seconds": 20.29629239998758
+}

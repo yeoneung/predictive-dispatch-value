@@ -1,0 +1,11 @@
+{
+  "completed": true,
+  "methods": [
+    "no_battery",
+    "rule",
+    "cached",
+    "corrected",
+    "lookahead4h",
+    "lookahead24h"
+  ]
+}

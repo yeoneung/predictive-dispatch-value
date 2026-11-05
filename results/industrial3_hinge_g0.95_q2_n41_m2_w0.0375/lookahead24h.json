@@ -1,0 +1,75 @@
+{
+  "months": [
+    {
+      "month": "2017-01",
+      "n": 2976,
+      "energy_eur": 12342.8109579375,
+      "tariff_eur": 749.6902736839495,
+      "wear_eur": 1.3645546875,
+      "credit_eur": -7.526413,
+      "total_eur": 13101.392199308948,
+      "exceedance_hours": 30.0,
+      "throughput_kwh": 36.388125,
+      "start_soc": 0.5,
+      "end_soc": 0.1
+    },
+    {
+      "month": "2017-02",
+      "n": 2688,
+      "energy_eur": 11739.338721,
+      "tariff_eur": 778.9679869783253,
+      "wear_eur": 0.8561249999999999,
+      "credit_eur": 0.0,
+      "total_eur": 12519.162832978325,
+      "exceedance_hours": 35.25,
+      "throughput_kwh": 22.83,
+      "start_soc": 0.1,
+      "end_soc": 0.1
+    },
+    {
+      "month": "2017-03",
+      "n": 2972,
+      "energy_eur": 12681.3805941875,
+      "tariff_eur": 402.53229477758885,
+      "wear_eur": 0.017835937500000013,
+      "credit_eur": 0.0,
+      "total_eur": 13083.93072490259,
+      "exceedance_hours": 23.5,
+      "throughput_kwh": 0.47562500000000035,
+      "start_soc": 0.1,
+      "end_soc": 0.1
+    },
+    {
+      "month": "2017-04",
+      "n": 2880,
+      "energy_eur": 12173.266518514472,
+      "tariff_eur": 858.0489215268449,
+      "wear_eur": 0.1700985197368421,
+      "credit_eur": 0.0,
+      "total_eur": 13031.485538561054,
+      "exceedance_hours": 36.0,
+      "throughput_kwh": 4.535960526315789,
+      "start_soc": 0.1,
+      "end_soc": 0.1
+    },
+    {
+      "month": "2017-05",
+      "n": 2976,
+      "energy_eur": 13984.339824607072,
+      "tariff_eur": 1482.6682214076807,
+      "wear_eur": 1.298878680098684,
+      "credit_eur": 0.0,
+      "total_eur": 15468.30692469485,
+      "exceedance_hours": 59.5,
+      "throughput_kwh": 34.636764802631575,
+      "start_soc": 0.1,
+      "end_soc": 0.1
+    }
+  ],
+  "total_eur": 67204.27822044576,
+  "online_seconds": 4.321229199878871,
+  "offline_seconds": 0.0,
+  "physical_error": 0.0,
+  "mean_online_ms": 0.2981803201682909,
+  "amortized_ms": 0.2981803201682909
+}

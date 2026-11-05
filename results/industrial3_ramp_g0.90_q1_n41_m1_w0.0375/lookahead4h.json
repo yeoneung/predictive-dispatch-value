@@ -1,0 +1,75 @@
+{
+  "months": [
+    {
+      "month": "2017-01",
+      "n": 2976,
+      "energy_eur": 12357.413487038577,
+      "tariff_eur": 812.2448107480121,
+      "wear_eur": 47.031816349009965,
+      "credit_eur": -6.773771699999999,
+      "total_eur": 13223.4638858356,
+      "exceedance_hours": 76.0,
+      "throughput_kwh": 1254.1817693069324,
+      "start_soc": 0.5,
+      "end_soc": 0.14
+    },
+    {
+      "month": "2017-02",
+      "n": 2688,
+      "energy_eur": 11755.225738600533,
+      "tariff_eur": 859.3834523752621,
+      "wear_eur": 50.759253188029106,
+      "credit_eur": 0.7558945440926507,
+      "total_eur": 12664.612549619733,
+      "exceedance_hours": 76.5,
+      "throughput_kwh": 1353.5800850141095,
+      "start_soc": 0.14,
+      "end_soc": 0.18017289745288498
+    },
+    {
+      "month": "2017-03",
+      "n": 2972,
+      "energy_eur": 12697.537787938429,
+      "tariff_eur": 738.8759129178923,
+      "wear_eur": 48.1823833056077,
+      "credit_eur": 1.5130719232405365,
+      "total_eur": 13483.083012238689,
+      "exceedance_hours": 67.25,
+      "throughput_kwh": 1284.8635548162054,
+      "start_soc": 0.18017289745288498,
+      "end_soc": 0.2605868701243574
+    },
+    {
+      "month": "2017-04",
+      "n": 2880,
+      "energy_eur": 12186.546450458327,
+      "tariff_eur": 871.7615448925966,
+      "wear_eur": 49.35102392181329,
+      "credit_eur": -1.5163251673331877,
+      "total_eur": 13109.175344440071,
+      "exceedance_hours": 76.25,
+      "throughput_kwh": 1316.0273045816878,
+      "start_soc": 0.2605868701243574,
+      "end_soc": 0.18
+    },
+    {
+      "month": "2017-05",
+      "n": 2976,
+      "energy_eur": 14009.037788341067,
+      "tariff_eur": 1350.9656190224293,
+      "wear_eur": 73.99491135358761,
+      "credit_eur": 2.580016362126065,
+      "total_eur": 15431.418302354958,
+      "exceedance_hours": 112.25,
+      "throughput_kwh": 1973.1976360956696,
+      "start_soc": 0.18,
+      "end_soc": 0.31711797968706024
+    }
+  ],
+  "total_eur": 67911.75309448905,
+  "online_seconds": 0.7545592999085784,
+  "offline_seconds": 0.0,
+  "physical_error": 0.0,
+  "mean_online_ms": 0.052067299193249955,
+  "amortized_ms": 0.052067299193249955
+}

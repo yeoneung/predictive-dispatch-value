@@ -1,0 +1,16 @@
+{
+  "status": 1,
+  "success": false,
+  "seconds": 60.20412310026586,
+  "lower_bound": 64748.74015952238,
+  "message": "Time limit reached. (HiGHS Status 13: Time limit reached)",
+  "raw_simultaneous_kw": 0.0,
+  "boundary_roundoff_recoveries": 2018,
+  "physical_residual": 2.1316282072803006e-14,
+  "solver_incumbent_objective": 64792.67399800776,
+  "solver_gap": 0.02367968881439029,
+  "objective": 64792.67399800842,
+  "recovered_gap_eur": 43.93383848603844,
+  "information": "Full realized future over the entire continuous test sequence; LP/MILP bound only",
+  "bound_scope": "Same linear-throughput objective; not a rainflow-cost certificate"
+}

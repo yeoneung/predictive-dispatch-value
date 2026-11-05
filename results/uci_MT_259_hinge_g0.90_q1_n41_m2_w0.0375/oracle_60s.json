@@ -1,0 +1,16 @@
+{
+  "status": 0,
+  "success": true,
+  "seconds": 0.45229560043662786,
+  "lower_bound": 155145.96381752123,
+  "message": "Optimization terminated successfully. (HiGHS Status 7: Optimal)",
+  "raw_simultaneous_kw": 0.0,
+  "boundary_roundoff_recoveries": 1021,
+  "physical_residual": 7.771561172376096e-16,
+  "solver_incumbent_objective": 155145.96381752123,
+  "solver_gap": 0.0,
+  "objective": 155145.96381752056,
+  "recovered_gap_eur": -6.693881005048752e-10,
+  "information": "Full realized future over the entire continuous test sequence; LP/MILP bound only",
+  "bound_scope": "Same linear-throughput objective; not a rainflow-cost certificate"
+}

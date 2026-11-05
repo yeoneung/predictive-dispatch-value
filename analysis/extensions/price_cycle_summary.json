@@ -1,0 +1,72 @@
+[
+  {
+    "regime": "dayahead",
+    "spread": 0.0,
+    "tariff": "hinge",
+    "min_saving_eur": -31.814280555616797,
+    "max_saving_eur": -29.59512481925828
+  },
+  {
+    "regime": "dayahead",
+    "spread": 0.0,
+    "tariff": "none",
+    "min_saving_eur": -1.0925598862579915,
+    "max_saving_eur": 1.5136748084493905
+  },
+  {
+    "regime": "tou",
+    "spread": 0.0,
+    "tariff": "hinge",
+    "min_saving_eur": -150.22111064152094,
+    "max_saving_eur": -133.297902772815
+  },
+  {
+    "regime": "tou",
+    "spread": 0.0,
+    "tariff": "none",
+    "min_saving_eur": 0.0,
+    "max_saving_eur": 0.0
+  },
+  {
+    "regime": "tou",
+    "spread": 0.1,
+    "tariff": "hinge",
+    "min_saving_eur": -82.59633852843771,
+    "max_saving_eur": 50.99304895820817
+  },
+  {
+    "regime": "tou",
+    "spread": 0.1,
+    "tariff": "none",
+    "min_saving_eur": -0.5879730028272289,
+    "max_saving_eur": 0.9148752007484456
+  },
+  {
+    "regime": "tou",
+    "spread": 0.2,
+    "tariff": "hinge",
+    "min_saving_eur": 36.93359930899574,
+    "max_saving_eur": 177.02328685052981
+  },
+  {
+    "regime": "tou",
+    "spread": 0.2,
+    "tariff": "none",
+    "min_saving_eur": -0.12369814446281618,
+    "max_saving_eur": -0.019986764428391656
+  },
+  {
+    "regime": "tou",
+    "spread": 0.3,
+    "tariff": "hinge",
+    "min_saving_eur": 177.16224438068573,
+    "max_saving_eur": 272.0779041287393
+  },
+  {
+    "regime": "tou",
+    "spread": 0.3,
+    "tariff": "none",
+    "min_saving_eur": -1.5896184482479923,
+    "max_saving_eur": -0.7437920044447476
+  }
+]

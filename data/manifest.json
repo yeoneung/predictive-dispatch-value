@@ -1,0 +1,481 @@
+{
+  "sites": {
+    "industrial1": {
+      "source": "OPSD/CoSSMic",
+      "battery": [
+        51.9384999999629,
+        25.96924999998145,
+        0.95,
+        0.95,
+        0.1,
+        0.9
+      ],
+      "paths": {
+        "train": "data/industrial1_train.npz",
+        "validation": "data/industrial1_validation.npz",
+        "test": "data/industrial1_test.npz"
+      },
+      "forecast_cap_kw": 306.31199999991804,
+      "thresholds": [
+        {
+          "quantile": 0.8,
+          "threshold_kw": 53.24800000002142,
+          "width_kw": 5.324800000002142,
+          "ramp_multiplier": 1.1557560941014944,
+          "hinge_per_kw": 0.060867212062683196
+        },
+        {
+          "quantile": 0.9,
+          "threshold_kw": 64.5,
+          "width_kw": 6.45,
+          "ramp_multiplier": 1.196737928608577,
+          "hinge_per_kw": 0.060909153617983575
+        },
+        {
+          "quantile": 0.95,
+          "threshold_kw": 76.04800000000978,
+          "width_kw": 7.604800000000978,
+          "ramp_multiplier": 1.2587989907208859,
+          "hinge_per_kw": 0.062431424306588615
+        }
+      ],
+      "sha256": {
+        "train": "7a5b98040ef25041e3d2eec76647091b9bb87bccd153d59d7ae4744189355347",
+        "validation": "f0a47f66f39a960293002c3b5ce3dcec4619e922bcf9e8c557ce7c7cd5c60e32",
+        "test": "b6c26ac5e3212b41f3530215994c643c178ae7fcbd32027b612675a680522850"
+      }
+    },
+    "industrial3": {
+      "source": "OPSD/CoSSMic",
+      "battery": [
+        89.5,
+        44.75,
+        0.95,
+        0.95,
+        0.1,
+        0.9
+      ],
+      "paths": {
+        "train": "data/industrial3_train.npz",
+        "validation": "data/industrial3_validation.npz",
+        "test": "data/industrial3_test.npz"
+      },
+      "forecast_cap_kw": 470.0,
+      "thresholds": [
+        {
+          "quantile": 0.8,
+          "threshold_kw": 104.0,
+          "width_kw": 10.4,
+          "ramp_multiplier": 1.1423543883755096,
+          "hinge_per_kw": 0.03220186155259814
+        },
+        {
+          "quantile": 0.9,
+          "threshold_kw": 128.0,
+          "width_kw": 12.8,
+          "ramp_multiplier": 1.163096859867436,
+          "hinge_per_kw": 0.03758871361876829
+        },
+        {
+          "quantile": 0.95,
+          "threshold_kw": 152.0,
+          "width_kw": 15.200000000000001,
+          "ramp_multiplier": 1.3355903807895013,
+          "hinge_per_kw": 0.05706190678566369
+        }
+      ],
+      "sha256": {
+        "train": "dcd2386bcf2b435e3c05aba0d0e67156802bc6a3a5d3f49ef23f97cbe78d76b2",
+        "validation": "544996b0e08788ed609037631e5e0cd6ca61249cfc715448e920265c190bfa7f",
+        "test": "bf61781a398b6575117749cb335aaf0b9727786e773529b9e79b84a0080a4cb5"
+      }
+    },
+    "uci_MT_066": {
+      "source": "UCI ElectricityLoadDiagrams20112014",
+      "battery": [
+        54.767533490938,
+        27.383766745469,
+        0.95,
+        0.95,
+        0.1,
+        0.9
+      ],
+      "paths": {
+        "train": "data/uci_MT_066_train.npz",
+        "validation": "data/uci_MT_066_validation.npz",
+        "test": "data/uci_MT_066_test.npz"
+      },
+      "forecast_cap_kw": 274.231678486998,
+      "thresholds": [
+        {
+          "quantile": 0.8,
+          "threshold_kw": 66.193853427896,
+          "width_kw": 6.619385342789601,
+          "ramp_multiplier": 1.211943733130322,
+          "hinge_per_kw": 0.06529955029658831
+        },
+        {
+          "quantile": 0.9,
+          "threshold_kw": 76.4381402679275,
+          "width_kw": 7.64381402679275,
+          "ramp_multiplier": 1.2266726762074327,
+          "hinge_per_kw": 0.06586135995352667
+        },
+        {
+          "quantile": 0.95,
+          "threshold_kw": 88.2584712371946,
+          "width_kw": 8.825847123719461,
+          "ramp_multiplier": 1.2641015661696577,
+          "hinge_per_kw": 0.07548923076923034
+        }
+      ],
+      "sha256": {
+        "train": "655183b164a4e6da11f40f7d4524e5f2b7f817dcf39fe0ecb47306235ff9acb3",
+        "validation": "6b12788fd02745b19129bfe8abe16d43a2f3dc267a68cb6439c66228989fa97f",
+        "test": "0915b13111569449dd33aec4be7066c35251f6a8ecbfb945a9920af2f753b67a"
+      }
+    },
+    "uci_MT_239": {
+      "source": "UCI ElectricityLoadDiagrams20112014",
+      "battery": [
+        94.8191318327975,
+        47.40956591639875,
+        0.95,
+        0.95,
+        0.1,
+        0.9
+      ],
+      "paths": {
+        "train": "data/uci_MT_239_train.npz",
+        "validation": "data/uci_MT_239_validation.npz",
+        "test": "data/uci_MT_239_test.npz"
+      },
+      "forecast_cap_kw": 448.601286173634,
+      "thresholds": [
+        {
+          "quantile": 0.8,
+          "threshold_kw": 147.717041800643,
+          "width_kw": 14.7717041800643,
+          "ramp_multiplier": 1.4576383105682655,
+          "hinge_per_kw": 0.0627285766306184
+        },
+        {
+          "quantile": 0.9,
+          "threshold_kw": 159.815112540193,
+          "width_kw": 15.981511254019303,
+          "ramp_multiplier": 1.514185348773419,
+          "hinge_per_kw": 0.06965811182507456
+        },
+        {
+          "quantile": 0.95,
+          "threshold_kw": 171.093247588424,
+          "width_kw": 17.1093247588424,
+          "ramp_multiplier": 1.7420176615802003,
+          "hinge_per_kw": 0.08635073829921865
+        }
+      ],
+      "sha256": {
+        "train": "5075f815091f19e2ff20e3a14fea9819a2b1343e68d2540ac64341f24a6a70d8",
+        "validation": "00e4c597ce359868df637e0067458b7040109b21d540b3ea575be317d15b6ca5",
+        "test": "6bb8dc1824958aa63a15e6a337c631536fa0f97ac1b5b34d35ca5803a4f46861"
+      }
+    },
+    "uci_MT_259": {
+      "source": "UCI ElectricityLoadDiagrams20112014",
+      "battery": [
+        116.926977687627,
+        58.4634888438135,
+        0.95,
+        0.95,
+        0.1,
+        0.9
+      ],
+      "paths": {
+        "train": "data/uci_MT_259_train.npz",
+        "validation": "data/uci_MT_259_validation.npz",
+        "test": "data/uci_MT_259_test.npz"
+      },
+      "forecast_cap_kw": 553.14401622718,
+      "thresholds": [
+        {
+          "quantile": 0.8,
+          "threshold_kw": 194.74645030426,
+          "width_kw": 19.474645030426004,
+          "ramp_multiplier": 1.4866142036299619,
+          "hinge_per_kw": 0.0594599789168512
+        },
+        {
+          "quantile": 0.9,
+          "threshold_kw": 209.432048681542,
+          "width_kw": 20.9432048681542,
+          "ramp_multiplier": 1.8925655474661855,
+          "hinge_per_kw": 0.08176916387629803
+        },
+        {
+          "quantile": 0.95,
+          "threshold_kw": 219.594320486815,
+          "width_kw": 21.959432048681503,
+          "ramp_multiplier": 2.336553486484778,
+          "hinge_per_kw": 0.10150521458160884
+        }
+      ],
+      "sha256": {
+        "train": "f978db490629cb0bf2b94f32a94e3243e164386db0e4f56fadb5e655ad46ddc5",
+        "validation": "40336b31f4dd43d005b04d802211b6d3954b6e31f15568ba369e7425fcdf58dc",
+        "test": "917b8ee448bacfa746e4866ced2cd5f643c2adcd7a7aadc1ee3db8f19fd86f31"
+      }
+    },
+    "uci_MT_297": {
+      "source": "UCI ElectricityLoadDiagrams20112014",
+      "battery": [
+        116.7672413793105,
+        58.38362068965525,
+        0.95,
+        0.95,
+        0.1,
+        0.9
+      ],
+      "paths": {
+        "train": "data/uci_MT_297_train.npz",
+        "validation": "data/uci_MT_297_validation.npz",
+        "test": "data/uci_MT_297_test.npz"
+      },
+      "forecast_cap_kw": 548.655172413794,
+      "thresholds": [
+        {
+          "quantile": 0.8,
+          "threshold_kw": 188.560344827586,
+          "width_kw": 18.8560344827586,
+          "ramp_multiplier": 1.5126347758366647,
+          "hinge_per_kw": 0.05714095158636566
+        },
+        {
+          "quantile": 0.9,
+          "threshold_kw": 202.396551724138,
+          "width_kw": 20.2396551724138,
+          "ramp_multiplier": 1.713092401089011,
+          "hinge_per_kw": 0.06822536585165984
+        },
+        {
+          "quantile": 0.95,
+          "threshold_kw": 213.637931034483,
+          "width_kw": 21.3637931034483,
+          "ramp_multiplier": 1.9073667289160785,
+          "hinge_per_kw": 0.07831033044541004
+        }
+      ],
+      "sha256": {
+        "train": "4955bfcf9689d51292e5558692b74b2112a234b4f8545f54e461417d8505a16d",
+        "validation": "8eebad4e7d2a0514bee648be6fd9b19abc9a41fd4a769239b747b4f224524296",
+        "test": "7ce93c63b35cb20096c724508ab101246ded709b8276fdd2c3f1b34e84576bcd"
+      }
+    },
+    "uci_MT_320": {
+      "source": "UCI ElectricityLoadDiagrams20112014",
+      "battery": [
+        71.85618729097,
+        35.928093645485,
+        0.95,
+        0.95,
+        0.1,
+        0.9
+      ],
+      "paths": {
+        "train": "data/uci_MT_320_train.npz",
+        "validation": "data/uci_MT_320_validation.npz",
+        "test": "data/uci_MT_320_test.npz"
+      },
+      "forecast_cap_kw": 340.178372352286,
+      "thresholds": [
+        {
+          "quantile": 0.8,
+          "threshold_kw": 124.158305462653,
+          "width_kw": 12.415830546265301,
+          "ramp_multiplier": 1.9276007871136422,
+          "hinge_per_kw": 0.1357749020776782
+        },
+        {
+          "quantile": 0.9,
+          "threshold_kw": 129.749163879599,
+          "width_kw": 12.974916387959901,
+          "ramp_multiplier": 2.3161215185087833,
+          "hinge_per_kw": 0.16194882902144425
+        },
+        {
+          "quantile": 0.95,
+          "threshold_kw": 134.22519509476,
+          "width_kw": 13.422519509476002,
+          "ramp_multiplier": 2.5040097456403547,
+          "hinge_per_kw": 0.173205966181579
+        }
+      ],
+      "sha256": {
+        "train": "18749ac6c3253d453cae2799ba27561cc4e429df140fcdca43e626801f2c7480",
+        "validation": "3c11340316f12cacceb4e26e50b1a5ab542c5609f56fa3e3d75df59b3296cc27",
+        "test": "18db394c2b1ec69dad6ce341b27520feca0b8826d851eb5f7a8f0620dab13476"
+      }
+    }
+  },
+  "external_selection": {
+    "seed": 20261104,
+    "eligible": [
+      "MT_002",
+      "MT_003",
+      "MT_004",
+      "MT_005",
+      "MT_009",
+      "MT_010",
+      "MT_011",
+      "MT_013",
+      "MT_014",
+      "MT_016",
+      "MT_017",
+      "MT_020",
+      "MT_022",
+      "MT_026",
+      "MT_027",
+      "MT_028",
+      "MT_029",
+      "MT_031",
+      "MT_035",
+      "MT_036",
+      "MT_037",
+      "MT_038",
+      "MT_042",
+      "MT_044",
+      "MT_045",
+      "MT_047",
+      "MT_051",
+      "MT_052",
+      "MT_053",
+      "MT_054",
+      "MT_055",
+      "MT_056",
+      "MT_057",
+      "MT_058",
+      "MT_059",
+      "MT_060",
+      "MT_061",
+      "MT_062",
+      "MT_063",
+      "MT_065",
+      "MT_066",
+      "MT_070",
+      "MT_071",
+      "MT_072",
+      "MT_073",
+      "MT_074",
+      "MT_075",
+      "MT_076",
+      "MT_077",
+      "MT_078",
+      "MT_079",
+      "MT_081",
+      "MT_082",
+      "MT_083",
+      "MT_085",
+      "MT_087",
+      "MT_090",
+      "MT_091",
+      "MT_093",
+      "MT_094",
+      "MT_095",
+      "MT_100",
+      "MT_118",
+      "MT_119",
+      "MT_123",
+      "MT_125",
+      "MT_126",
+      "MT_129",
+      "MT_135",
+      "MT_136",
+      "MT_137",
+      "MT_138",
+      "MT_142",
+      "MT_145",
+      "MT_146",
+      "MT_150",
+      "MT_151",
+      "MT_154",
+      "MT_156",
+      "MT_158",
+      "MT_159",
+      "MT_164",
+      "MT_168",
+      "MT_169",
+      "MT_172",
+      "MT_174",
+      "MT_176",
+      "MT_182",
+      "MT_183",
+      "MT_187",
+      "MT_188",
+      "MT_197",
+      "MT_230",
+      "MT_232",
+      "MT_234",
+      "MT_236",
+      "MT_237",
+      "MT_239",
+      "MT_243",
+      "MT_249",
+      "MT_250",
+      "MT_251",
+      "MT_256",
+      "MT_257",
+      "MT_258",
+      "MT_259",
+      "MT_261",
+      "MT_267",
+      "MT_270",
+      "MT_271",
+      "MT_272",
+      "MT_275",
+      "MT_277",
+      "MT_278",
+      "MT_281",
+      "MT_282",
+      "MT_284",
+      "MT_285",
+      "MT_286",
+      "MT_287",
+      "MT_288",
+      "MT_291",
+      "MT_293",
+      "MT_296",
+      "MT_297",
+      "MT_300",
+      "MT_301",
+      "MT_302",
+      "MT_303",
+      "MT_304",
+      "MT_306",
+      "MT_311",
+      "MT_315",
+      "MT_319",
+      "MT_320",
+      "MT_321",
+      "MT_330",
+      "MT_333",
+      "MT_334",
+      "MT_335",
+      "MT_366"
+    ],
+    "selected": [
+      "MT_066",
+      "MT_239",
+      "MT_259",
+      "MT_297",
+      "MT_320"
+    ],
+    "dst_training_dates_removed": [
+      "2012-03-25",
+      "2012-10-28"
+    ],
+    "units": "kW; integrate with dt=0.25 hours; do not divide kW by four twice",
+    "label_semantics": "end-of-interval labels shifted back 15 minutes; fixed quarter-hour source grid",
+    "scope": "unknown customer types and contracts; Apr-Sep blocks avoid source DST distortion"
+  },
+  "protocol_sha256": "2439bd9801b3cabbc939dca2f0d59aa7b2dc49694702e9c1c131779c2cbb1c99",
+  "protocol_hash_scope": "Recorded design-document hash; numerical settings and input hashes are retained unchanged."
+}

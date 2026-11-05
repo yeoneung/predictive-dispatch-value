@@ -1,0 +1,75 @@
+{
+  "months": [
+    {
+      "month": "2017-01",
+      "n": 2976,
+      "energy_eur": 12376.524400313365,
+      "tariff_eur": 1153.684934843146,
+      "wear_eur": 60.51532829813019,
+      "credit_eur": 7.526413,
+      "total_eur": 13583.198250454641,
+      "exceedance_hours": 43.5,
+      "throughput_kwh": 1613.7420879501385,
+      "start_soc": 0.5,
+      "end_soc": 0.9
+    },
+    {
+      "month": "2017-02",
+      "n": 2688,
+      "energy_eur": 11760.640352495153,
+      "tariff_eur": 1053.755436478588,
+      "wear_eur": 71.29019278047092,
+      "credit_eur": 0.0,
+      "total_eur": 12885.685981754212,
+      "exceedance_hours": 41.25,
+      "throughput_kwh": 1901.0718074792244,
+      "start_soc": 0.9,
+      "end_soc": 0.9
+    },
+    {
+      "month": "2017-03",
+      "n": 2972,
+      "energy_eur": 12703.134703340718,
+      "tariff_eur": 634.5258127393918,
+      "wear_eur": 73.70571814404431,
+      "credit_eur": -0.5056705000000041,
+      "total_eur": 13411.871904724156,
+      "exceedance_hours": 33.75,
+      "throughput_kwh": 1965.485817174515,
+      "start_soc": 0.9,
+      "end_soc": 0.8731255513084385
+    },
+    {
+      "month": "2017-04",
+      "n": 2880,
+      "energy_eur": 12184.432221355331,
+      "tariff_eur": 1080.4705289331348,
+      "wear_eur": 73.26615044148198,
+      "credit_eur": -10.407628349999996,
+      "total_eur": 13348.576529079948,
+      "exceedance_hours": 45.5,
+      "throughput_kwh": 1953.764011772853,
+      "start_soc": 0.8731255513084385,
+      "end_soc": 0.32
+    },
+    {
+      "month": "2017-05",
+      "n": 2976,
+      "energy_eur": 14011.441344566656,
+      "tariff_eur": 2027.004905668222,
+      "wear_eur": 96.14264614352493,
+      "credit_eur": -1.5052825999999997,
+      "total_eur": 16136.094178978403,
+      "exceedance_hours": 72.25,
+      "throughput_kwh": 2563.8038971606647,
+      "start_soc": 0.32,
+      "end_soc": 0.24000000000000002
+    }
+  ],
+  "total_eur": 69365.42684499135,
+  "online_seconds": 6.69798839930445,
+  "offline_seconds": 0.434820300899446,
+  "physical_error": 1.3877787807814457e-17,
+  "mean_online_ms": 0.46218523318413257,
+  "amortized_ms": 0.49218939416256524
+}

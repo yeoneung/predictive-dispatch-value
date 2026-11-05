@@ -1,0 +1,5 @@
+Hinge certificate checked against 600 independent LPs. Maximum gap/bound: 1.0000000000010245
+----------------------------------------------------------------------
+Ran 31 tests in 7.367s
+
+OK

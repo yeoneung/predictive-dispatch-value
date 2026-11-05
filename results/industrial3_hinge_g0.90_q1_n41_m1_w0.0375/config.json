@@ -1,0 +1,274 @@
+{
+  "site": "industrial3",
+  "tariff": "hinge",
+  "parameters": [
+    2.0,
+    128.0,
+    12.8,
+    0.4807596471840464
+  ],
+  "battery": [
+    89.5,
+    44.75,
+    0.95,
+    0.95,
+    0.1,
+    0.9
+  ],
+  "threshold_quantile": 0.9,
+  "intensity": 1.0,
+  "grid": 41,
+  "mode": 1,
+  "wear": 0.0375,
+  "rule": {
+    "parameters": [
+      96.0,
+      44.75,
+      0.0
+    ],
+    "cost_eur": 25860.736324722257
+  },
+  "rule_candidates": [
+    {
+      "parameters": null,
+      "cost_eur": 26463.173049785866
+    },
+    {
+      "parameters": [
+        64.0,
+        44.75,
+        0.0
+      ],
+      "cost_eur": 26070.218437645923
+    },
+    {
+      "parameters": [
+        64.0,
+        11.1875,
+        1.0
+      ],
+      "cost_eur": 26363.261624938605
+    },
+    {
+      "parameters": [
+        64.0,
+        22.375,
+        1.0
+      ],
+      "cost_eur": 26148.738291658894
+    },
+    {
+      "parameters": [
+        64.0,
+        44.75,
+        1.0
+      ],
+      "cost_eur": 26073.14275577377
+    },
+    {
+      "parameters": [
+        64.0,
+        1000000000.0,
+        1.0
+      ],
+      "cost_eur": 26073.14275577377
+    },
+    {
+      "parameters": [
+        64.0,
+        11.1875,
+        2.0
+      ],
+      "cost_eur": 26490.338679479126
+    },
+    {
+      "parameters": [
+        64.0,
+        22.375,
+        2.0
+      ],
+      "cost_eur": 26442.004210068113
+    },
+    {
+      "parameters": [
+        64.0,
+        44.75,
+        2.0
+      ],
+      "cost_eur": 26377.550144002496
+    },
+    {
+      "parameters": [
+        64.0,
+        1000000000.0,
+        2.0
+      ],
+      "cost_eur": 26377.550144002496
+    },
+    {
+      "parameters": [
+        96.0,
+        44.75,
+        0.0
+      ],
+      "cost_eur": 25860.736324722257
+    },
+    {
+      "parameters": [
+        96.0,
+        11.1875,
+        1.0
+      ],
+      "cost_eur": 26363.261624938656
+    },
+    {
+      "parameters": [
+        96.0,
+        22.375,
+        1.0
+      ],
+      "cost_eur": 26105.44784644895
+    },
+    {
+      "parameters": [
+        96.0,
+        44.75,
+        1.0
+      ],
+      "cost_eur": 25874.963497877136
+    },
+    {
+      "parameters": [
+        96.0,
+        1000000000.0,
+        1.0
+      ],
+      "cost_eur": 25874.963497877136
+    },
+    {
+      "parameters": [
+        96.0,
+        11.1875,
+        2.0
+      ],
+      "cost_eur": 26490.338679479162
+    },
+    {
+      "parameters": [
+        96.0,
+        22.375,
+        2.0
+      ],
+      "cost_eur": 26420.405133276687
+    },
+    {
+      "parameters": [
+        96.0,
+        44.75,
+        2.0
+      ],
+      "cost_eur": 26135.785227460827
+    },
+    {
+      "parameters": [
+        96.0,
+        1000000000.0,
+        2.0
+      ],
+      "cost_eur": 26135.785227460827
+    },
+    {
+      "parameters": [
+        128.0,
+        44.75,
+        0.0
+      ],
+      "cost_eur": 25940.444813673745
+    },
+    {
+      "parameters": [
+        128.0,
+        11.1875,
+        1.0
+      ],
+      "cost_eur": 26394.05946066503
+    },
+    {
+      "parameters": [
+        128.0,
+        22.375,
+        1.0
+      ],
+      "cost_eur": 26170.31210997838
+    },
+    {
+      "parameters": [
+        128.0,
+        44.75,
+        1.0
+      ],
+      "cost_eur": 25952.56212785213
+    },
+    {
+      "parameters": [
+        128.0,
+        1000000000.0,
+        1.0
+      ],
+      "cost_eur": 25952.56212785213
+    },
+    {
+      "parameters": [
+        128.0,
+        11.1875,
+        2.0
+      ],
+      "cost_eur": 26492.039080930157
+    },
+    {
+      "parameters": [
+        128.0,
+        22.375,
+        2.0
+      ],
+      "cost_eur": 26452.835920503927
+    },
+    {
+      "parameters": [
+        128.0,
+        44.75,
+        2.0
+      ],
+      "cost_eur": 26208.904847611077
+    },
+    {
+      "parameters": [
+        128.0,
+        1000000000.0,
+        2.0
+      ],
+      "cost_eur": 26208.904847611077
+    }
+  ],
+  "rule_selection_seconds": 0.002135000191628933,
+  "input_sha256": {
+    "train": "dcd2386bcf2b435e3c05aba0d0e67156802bc6a3a5d3f49ef23f97cbe78d76b2",
+    "validation": "544996b0e08788ed609037631e5e0cd6ca61249cfc715448e920265c190bfa7f",
+    "test": "bf61781a398b6575117749cb335aaf0b9727786e773529b9e79b84a0080a4cb5"
+  },
+  "source_sha256": {
+    "analyze.py": "a370d036a6491cc792b78bfa27fca5e9a770dde5476c02fe450297aa9fc19cdc",
+    "dispatch.py": "61cb10e90b4d556ed3f071f15ae61eb8214865b4767c7bc37a29921e514fd69b",
+    "fetch_data.py": "80b752735d45e19396d043ff0ef2e680b991d2e7138d524cb95550103cfdb6cc",
+    "oracle.py": "e0ab71ff115f6f86b1a60b5b1dfbfdde653a15b8ec66ee3d3900e0071254f44d",
+    "paper_assets.py": "ae0ea1d4232805c18ec3bca4daba1e8b14471ddbe6f716144e97443458ddc9b9",
+    "pipeline.py": "81de3ff42498fd986bf06a3471956ee1d786decc06ba112d9932528c5c1d6952",
+    "prepare.py": "3dade08af1ee0d6513aff5b03dce6c9565530bc6ff2ce8c7bb807b5f06c5b10b",
+    "rule_robustness.py": "0766cb8375de90f67303cbe35b57d16816065a8b6e79da83ea92fec332864858",
+    "run.py": "0c7f829dbd954983372e925865b31da278ceca7443ac2cfe46fbe99a568504f8",
+    "stochastic.py": "ad90e14f181f785f8ae64de7514d38b9d8a2742051a6b7837f076d4506d3da58",
+    "test_dispatch.py": "4f435de58ea3cfd099eadcee56c30129d160433f5773c9cb6de94f36ec57805d",
+    "test_hinge_structure.py": "dfc53841786ce3336e7cf536741ec5aa7e28a591e5ed82b83259266362a64c57"
+  },
+  "protocol_sha256": "68df9e2ce04ee9753f25f5b4f03ac1dbe89adcc1872402118cb86b421ff97ace"
+}

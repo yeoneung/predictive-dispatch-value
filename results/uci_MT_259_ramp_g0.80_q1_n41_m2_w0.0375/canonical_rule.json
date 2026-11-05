@@ -1,0 +1,98 @@
+{
+  "months": [
+    {
+      "month": "2014-04",
+      "n": 2880,
+      "energy_eur": 22854.92775587729,
+      "tariff_eur": 0.0,
+      "wear_eur": 4.15080781213991,
+      "credit_eur": 9.832857261663305,
+      "total_eur": 22849.245706427766,
+      "exceedance_hours": 0.0,
+      "throughput_kwh": 110.68820832373095,
+      "start_soc": 0.5,
+      "end_soc": 0.9
+    },
+    {
+      "month": "2014-05",
+      "n": 2976,
+      "energy_eur": 24889.057187340215,
+      "tariff_eur": 0.0,
+      "wear_eur": 19.037239848178626,
+      "credit_eur": 0.0,
+      "total_eur": 24908.094427188393,
+      "exceedance_hours": 0.0,
+      "throughput_kwh": 507.65972928476333,
+      "start_soc": 0.9,
+      "end_soc": 0.9
+    },
+    {
+      "month": "2014-06",
+      "n": 2880,
+      "energy_eur": 26272.12534237387,
+      "tariff_eur": 784.9777884731695,
+      "wear_eur": 86.41934885444205,
+      "credit_eur": 0.0,
+      "total_eur": 27143.52247970148,
+      "exceedance_hours": 46.5,
+      "throughput_kwh": 2304.515969451788,
+      "start_soc": 0.9,
+      "end_soc": 0.9
+    },
+    {
+      "month": "2014-07",
+      "n": 2976,
+      "energy_eur": 27295.319786254746,
+      "tariff_eur": 361.4757158637299,
+      "wear_eur": 122.34013406176577,
+      "credit_eur": 0.0,
+      "total_eur": 27779.135636180243,
+      "exceedance_hours": 23.25,
+      "throughput_kwh": 3262.4035749804207,
+      "start_soc": 0.9,
+      "end_soc": 0.9
+    },
+    {
+      "month": "2014-08",
+      "n": 2976,
+      "energy_eur": 27023.038698792803,
+      "tariff_eur": 0.0,
+      "wear_eur": 96.34310541486393,
+      "credit_eur": 0.0,
+      "total_eur": 27119.381804207667,
+      "exceedance_hours": 0.0,
+      "throughput_kwh": 2569.149477729705,
+      "start_soc": 0.9,
+      "end_soc": 0.9
+    },
+    {
+      "month": "2014-09",
+      "n": 2880,
+      "energy_eur": 26049.40164914482,
+      "tariff_eur": 0.0,
+      "wear_eur": 87.09226557539372,
+      "credit_eur": 0.0,
+      "total_eur": 26136.493914720213,
+      "exceedance_hours": 0.0,
+      "throughput_kwh": 2322.4604153438327,
+      "start_soc": 0.9,
+      "end_soc": 0.9
+    }
+  ],
+  "total_eur": 155935.8739684258,
+  "online_seconds": 0.00030559953302145004,
+  "offline_seconds": 0.0,
+  "physical_error": 1.3877787807814457e-17,
+  "mean_online_ms": 1.7395237535373978e-05,
+  "amortized_ms": 1.7395237535373978e-05,
+  "selection": [
+    {
+      "parameters": [
+        194.74645030426,
+        58.4634888438135,
+        0.0
+      ],
+      "selection": "No fitting: charge to G and shave to G"
+    }
+  ]
+}
