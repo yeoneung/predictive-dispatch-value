@@ -32,7 +32,7 @@ python research/analyze_preinterval.py --complete
 python research/analyze_comparator_completion.py --strict
 ```
 
-These commands audit the stored results; they do not repeat the full experiments. The 31 unit tests include 600 independent LP checks of the constant-price performance bound. The extension audit checks 1,065 trajectories, the pre-interval audit checks 240 trajectories, and the comparator audit checks 60 additional trajectories. The audits recompute physical constraints, billing, inventory credit and the applicable information restrictions.
+These commands audit the stored results; they do not repeat the full experiments. The 34 unit tests include 600 independent LP checks of the constant-price performance bound, as well as checks of the Bellman value bounds, restricted-action equivalence, prefix discharge dominance and terminal-inventory tightness. The extension audit checks 1,065 trajectories, the pre-interval audit checks 240 trajectories, and the comparator audit checks 60 additional trajectories. The audits recompute physical constraints, billing, inventory credit and the applicable information restrictions.
 
 The numerical kernels run on CPU with Numba. Monthly state-parallel execution uses six threads per worker. Two workers are the default; reduce this on a smaller machine. There is no CUDA dependency or neural-network training.
 
