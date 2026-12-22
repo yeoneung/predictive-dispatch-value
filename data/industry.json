@@ -1,0 +1,310 @@
+{
+  "sites": {
+    "IP2016_01": {
+      "year": 2016,
+      "column": "LG 1",
+      "intervals": 11716,
+      "sha256": "63bbdbf528f6809c2741a440f4b6d64891c16695a8eb2a4bf4f0a58eeba07654"
+    },
+    "IP2016_02": {
+      "year": 2016,
+      "column": "LG 2",
+      "intervals": 11716,
+      "sha256": "8eeec08e2bb913632740156a3542b64116c70cfb8b864ae56f410b1ececdf952"
+    },
+    "IP2016_03": {
+      "year": 2016,
+      "column": "LG 3",
+      "intervals": 11716,
+      "sha256": "814a8d92337a3823dd0e6aa7eaf742cc84b099119a92fa22320f07b7ce0356a2"
+    },
+    "IP2016_04": {
+      "year": 2016,
+      "column": "LG 4",
+      "intervals": 11716,
+      "sha256": "831477a8c3ab6cfaf20a765fe70c59244711f3252fe7d14e91f8957e65a9338a"
+    },
+    "IP2016_05": {
+      "year": 2016,
+      "column": "LG 5",
+      "intervals": 11716,
+      "sha256": "34d6f0a53b76e836cc3a5eae609c5219687e0a219d9551398c19e5c64a3a7ea3"
+    },
+    "IP2016_06": {
+      "year": 2016,
+      "column": "LG 6",
+      "intervals": 11716,
+      "sha256": "f5015d7cd04ec32bc6d46495226367694982cdab5638e0899c63cbdc06ac9851"
+    },
+    "IP2016_07": {
+      "year": 2016,
+      "column": "LG 7",
+      "intervals": 11716,
+      "sha256": "2e7ac34e2799388e284472f440a1f1c09c5667ce368a2ee97dca7dc334ae59a8"
+    },
+    "IP2016_08": {
+      "year": 2016,
+      "column": "LG 8",
+      "intervals": 11716,
+      "sha256": "72e0c1b69c57bdeb61c41a901e9b59eefe4251b37464069f49c689f1ee75a519"
+    },
+    "IP2016_09": {
+      "year": 2016,
+      "column": "LG 9",
+      "intervals": 11716,
+      "sha256": "37097537cb4fcb2d7c28d76092096e51476caa3cba32718b209874b60884383f"
+    },
+    "IP2016_10": {
+      "year": 2016,
+      "column": "LG 10",
+      "intervals": 11716,
+      "sha256": "25810ed37678cb8bb76b5b0027fb7f77d42e7399d360da6499b46d1ff921c6d2"
+    },
+    "IP2016_11": {
+      "year": 2016,
+      "column": "LG 11",
+      "intervals": 11716,
+      "sha256": "ca044800eb13826f4d554f4b67b4e149e345a132dc08621c4cd3bd65f8216756"
+    },
+    "IP2016_12": {
+      "year": 2016,
+      "column": "LG 12",
+      "intervals": 11716,
+      "sha256": "93fc407da81f70d601f5706786f2de6d9558e873faac2ed9b7c68ee27e317c95"
+    },
+    "IP2016_13": {
+      "year": 2016,
+      "column": "LG 13",
+      "intervals": 11716,
+      "sha256": "9acb2afb8b56176389fb36f63b9d89bf6f53958e650fe03cb3aa1175a04676ac"
+    },
+    "IP2016_14": {
+      "year": 2016,
+      "column": "LG 14",
+      "intervals": 11716,
+      "sha256": "e060bd882a9d5745055e9de497cb19c9b934f1821c6f3797a269fa1d06a87b39"
+    },
+    "IP2016_15": {
+      "year": 2016,
+      "column": "LG 15",
+      "intervals": 11716,
+      "sha256": "bc420d4c6cbdb278b6d94e709cd2105ad8f89603be110d2e64333046585f0143"
+    },
+    "IP2016_16": {
+      "year": 2016,
+      "column": "LG 16",
+      "intervals": 11716,
+      "sha256": "f570ba1b63a2458e845b62b749d107e94e188350445f334c18a8e9782562fc41"
+    },
+    "IP2016_17": {
+      "year": 2016,
+      "column": "LG 17",
+      "intervals": 11716,
+      "sha256": "ef27bf76a390ab820d679037865c018b7d481d5ee6a526b12f1a111cb3ae2149"
+    },
+    "IP2016_18": {
+      "year": 2016,
+      "column": "LG 18",
+      "intervals": 11716,
+      "sha256": "28dea6ad36954f07478162fe7d3e312255115a08d166b3fa2ade02f5823b06f6"
+    },
+    "IP2016_19": {
+      "year": 2016,
+      "column": "LG 19",
+      "intervals": 11716,
+      "sha256": "714c3f54210757a35ae557877df69acf605f65e05564a20ad8f9054102b71ddf"
+    },
+    "IP2016_20": {
+      "year": 2016,
+      "column": "LG 20",
+      "intervals": 11716,
+      "sha256": "7df5c93c40d12072345fcf16552bfde2b135dd4cadee8e5b11b55aea7d88c702"
+    },
+    "IP2017_01": {
+      "year": 2017,
+      "column": "LG 01",
+      "intervals": 11716,
+      "sha256": "a6fe0125a5853922f6d480fda28d78f910dd9fa89040a9229f1941691618804b"
+    },
+    "IP2017_02": {
+      "year": 2017,
+      "column": "LG 02",
+      "intervals": 11716,
+      "sha256": "c3a02259bcfff5ad1c23a933b8bae43b10231e398f811575fec5aa397d70da43"
+    },
+    "IP2017_03": {
+      "year": 2017,
+      "column": "LG 03",
+      "intervals": 11716,
+      "sha256": "e8f10598db07e4e60c4545ade60568f56466f2e58cc70fd61d4117a35cc963d8"
+    },
+    "IP2017_04": {
+      "year": 2017,
+      "column": "LG 04",
+      "intervals": 11716,
+      "sha256": "f40e7738622ee054cc69b2b0b695e64724c67fbd02fbaecc6d3ec574985c6d0c"
+    },
+    "IP2017_05": {
+      "year": 2017,
+      "column": "LG 05",
+      "intervals": 11716,
+      "sha256": "d6e10d186aac8aa14e6a3564a6e9b623e9f02bad0cb7cd1012d847073ee895c3"
+    },
+    "IP2017_06": {
+      "year": 2017,
+      "column": "LG 06",
+      "intervals": 11716,
+      "sha256": "3b16a5eb161afad03a867b9c4646d3fde0887ea3b15197721e437290232d43a2"
+    },
+    "IP2017_07": {
+      "year": 2017,
+      "column": "LG 07",
+      "intervals": 11716,
+      "sha256": "083809d76d48c5f108e0bce8f586ed1c23401cd06dd27cfdeb169a67eefe0664"
+    },
+    "IP2017_08": {
+      "year": 2017,
+      "column": "LG 08",
+      "intervals": 11716,
+      "sha256": "7980d8ad3a49227e1f64f526e13457bc5ab3f0311701163a598abe0e59daa15d"
+    },
+    "IP2017_09": {
+      "year": 2017,
+      "column": "LG 09",
+      "intervals": 11716,
+      "sha256": "39cbb05c84ed4064ff90dcb9e3939fce86ed6034bffca5ce35b683b3b7cad54a"
+    },
+    "IP2017_10": {
+      "year": 2017,
+      "column": "LG 10",
+      "intervals": 11716,
+      "sha256": "2b1ac8fe5f261c5d724868d57958f1e82f174febedc90bebb8105a4bb325db1a"
+    },
+    "IP2017_11": {
+      "year": 2017,
+      "column": "LG 11",
+      "intervals": 11716,
+      "sha256": "051ae42a3e4e09b05682f9e5895e760e8632058318672463ec947d4ff17d7e99"
+    },
+    "IP2017_12": {
+      "year": 2017,
+      "column": "LG 12",
+      "intervals": 11716,
+      "sha256": "28b90fea8f6e5a67a3b3c92870c3dab4fef3acf0fab59ee379570655a75ed003"
+    },
+    "IP2017_13": {
+      "year": 2017,
+      "column": "LG 13",
+      "intervals": 11716,
+      "sha256": "ac499a0ae9c9b7c2c62a78a04637b62f2862bcc3c3878aa4435e341a464d35f1"
+    },
+    "IP2017_14": {
+      "year": 2017,
+      "column": "LG 14",
+      "intervals": 11716,
+      "sha256": "9c6709694e9a74c73189417126d61498576f8760277353ca2bc8cfe49b5ad9ff"
+    },
+    "IP2017_15": {
+      "year": 2017,
+      "column": "LG 15",
+      "intervals": 11716,
+      "sha256": "241bf61889026de23d2ffaf4bffa4045ea7a4bdd7ff6a9c8aa8ecb4f93ccd6dc"
+    },
+    "IP2017_16": {
+      "year": 2017,
+      "column": "LG 16",
+      "intervals": 11716,
+      "sha256": "a1ea8576f2775432c1deead5647386908ab86a0c32dad95b29e76872ec832e27"
+    },
+    "IP2017_17": {
+      "year": 2017,
+      "column": "LG 17",
+      "intervals": 11716,
+      "sha256": "234d0eecaa119ea1eff2db7a360a82dc11ce1c8b962a86c88219de5d2ef1a33b"
+    },
+    "IP2017_18": {
+      "year": 2017,
+      "column": "LG 18",
+      "intervals": 11716,
+      "sha256": "f1dba41053aa7393766a6573dd4f668dedf1892a64bed9b608c438546cf9c024"
+    },
+    "IP2017_19": {
+      "year": 2017,
+      "column": "LG 19",
+      "intervals": 11716,
+      "sha256": "c2f4abf90b98b061f9b4a2ec9c3337eb1d9c63ecaca282893ed0e757b246e362"
+    },
+    "IP2017_20": {
+      "year": 2017,
+      "column": "LG 20",
+      "intervals": 11716,
+      "sha256": "27189fda6728d79bc2d1d465403ca2bacf33aee6ebe78ee7f359b6d3c7446850"
+    },
+    "IP2017_21": {
+      "year": 2017,
+      "column": "LG 21",
+      "intervals": 11716,
+      "sha256": "9c1acd1e40b800b0cd61fda8d3472484141b7182f31e21b785043126f4d9fd88"
+    },
+    "IP2017_22": {
+      "year": 2017,
+      "column": "LG 22",
+      "intervals": 11716,
+      "sha256": "a474615f1f10756174bb982807df059cce32cd48fbdc944d953f9408f638180b"
+    },
+    "IP2017_23": {
+      "year": 2017,
+      "column": "LG 23",
+      "intervals": 11716,
+      "sha256": "bffe39b44ea801bcfba33f35a7c9b17d755910b21ec8ecd958e3ec4452cbc620"
+    },
+    "IP2017_24": {
+      "year": 2017,
+      "column": "LG 24",
+      "intervals": 11716,
+      "sha256": "a981cc18d57590bc82c21b61a679aac08cc18ff250a3c20c0cbf7e75bb59770b"
+    },
+    "IP2017_25": {
+      "year": 2017,
+      "column": "LG 25",
+      "intervals": 11716,
+      "sha256": "f827f4ac08054ad30961c2fbb90ec9991cb4c6d067d36b1c49cd824bd2dc9c8e"
+    },
+    "IP2017_26": {
+      "year": 2017,
+      "column": "LG 26",
+      "intervals": 11716,
+      "sha256": "9ad6cf6ad26bc6534d00fe17c89ab781be83e083abfc613a1f524505d5a3e0f3"
+    },
+    "IP2017_27": {
+      "year": 2017,
+      "column": "LG 27",
+      "intervals": 11716,
+      "sha256": "4e745fa1ba1bdb28994610b7f7d38cd718b93f0962471293d851a5ad34749d0d"
+    },
+    "IP2017_29": {
+      "year": 2017,
+      "column": "LG 29",
+      "intervals": 11716,
+      "sha256": "2f6059e2655e9bd4da4811060d6defc9f11f7c40bfd6d822cfd68e2108fef757"
+    },
+    "IP2017_30": {
+      "year": 2017,
+      "column": "LG 30",
+      "intervals": 11716,
+      "sha256": "65a579dc8120b5d8cdbf245fdac49966db88d739ce62d4eb33aa87532d6b06d5"
+    }
+  },
+  "excluded": [
+    [
+      "IP2017_28",
+      "IP2017_27",
+      "duplicate"
+    ]
+  ],
+  "sources": {
+    "opsd_prices_source_2018-06-30.csv": "6f2fb8b24614f45377518fb6528dc1925aff456ba5705b79b1d4a4fb698867e7",
+    "LoadProfile_20IPs_2016.csv": "48814e75e3532809b14f1efceb1bcdf4afcd2544216661d64f037dc9e35f6235",
+    "LoadProfile_30IPs_2017.csv": "6308c16a759ac40261da1a4a0b304a4401172066f5000ffd4fa28dd21609c49a"
+  }
+}

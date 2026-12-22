@@ -1,6 +1,7 @@
+﻿# Tested on CPython 3.11.7, 64-bit Windows. No GPU or proprietary solver.
 numpy==1.26.4
 scipy==1.16.1
 pandas==2.1.4
 numba==0.59.0
-requests>=2.31,<3
-rainflow==3.2.0
+llvmlite==0.42.0
+matplotlib==3.8.0

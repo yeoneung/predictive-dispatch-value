@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+<title>Control service fees | Predictive battery dispatch</title>
+<style>
+:root{--ink:#143954;--sea:#006c62;--rust:#a4411c;--line:#d6e2e5}
+*{box-sizing:border-box}
+body{margin:auto;max-width:1120px;padding:30px clamp(15px,4vw,55px);font:16px/1.45 system-ui,sans-serif;color:var(--ink);font-variant-numeric:tabular-nums}
+header{display:flex;justify-content:space-between;border-bottom:1px solid var(--ink);padding-bottom:12px;color:var(--sea);gap:10px;flex-wrap:wrap;font-size:12px;letter-spacing:.11em;font-weight:bold;text-transform:uppercase}
+h1{font:600 clamp(28px,4.3vw,45px)/1.11 Georgia,serif;letter-spacing:-.025em;margin:22px 0 10px}
+p{margin:8px 0 14px;max-width:85ch}
+.control{display:grid;grid-template-columns:1fr 1.1fr 1fr;gap:16px;background:#eef6f5;padding:18px;margin-top:22px}
+label,.eyebrow{display:block;font-size:13px;font-weight:650}
+select,button,input{font:inherit;color:inherit;cursor:pointer;accent-color:var(--sea)}
+select,button{min-height:36px;border:1px solid #859da6;background:white;border-radius:4px;padding:6px 7px}
+select{width:100%;margin-top:7px;font-size:14px;font-weight:400}
+button{color:var(--sea);font-size:13px;font-weight:600;padding:6px 14px}
+button:hover,button:focus{background:#e4f1f0}
+input{width:100%;margin:14px 0 0;height:20px}
+output{float:right;font-size:15px;color:var(--sea)}
+#design,footer,.muted{font-size:13px;color:#466070}
+.cards{display:grid;grid-template-columns:repeat(4,1fr);gap:12px;margin:20px 0 12px}
+.cards>div{border-top:2px solid var(--sea);padding-top:9px}
+.cards span{display:block;font-size:13px}
+.cards b{display:block;font-size:clamp(22px,3vw,31px);font-weight:600;letter-spacing:-.02em}
+.negative{color:var(--rust)}.positive{color:var(--sea)}
+.flex{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap}
+h2{font-size:20px;margin:0}
+.standfirst{font-size:14px}
+.scroll{overflow:auto;max-height:490px;border-bottom:1px solid var(--line);margin-bottom:16px}
+table{border-collapse:collapse;width:100%;text-align:right;font-size:14px;white-space:nowrap}
+th{position:sticky;top:0;background:var(--ink);color:white;z-index:1;font-size:13px;font-weight:550}
+td,th{padding:9px 10px}
+td{border-bottom:1px solid var(--line)}
+td:first-child,th:first-child{text-align:left}
+tr:nth-child(even){background:#f4f8f8}
+td:last-child,th:last-child{text-align:left}
+.gauge{min-width:158px}
+.track{position:relative;width:100%;height:12px;background:linear-gradient(to right,transparent 49.5%,#708692 49.5% 50.5%,transparent 50.5%)}
+.track i{position:absolute;background:var(--sea);top:2px;height:8px}
+.track i.left{background:var(--rust)}
+#readout{padding-bottom:14px;border-bottom:1px solid var(--line);margin-bottom:18px}
+footer{margin-top:22px;border-top:1px solid var(--line);padding-top:14px}
+@media(max-width:750px){.control{grid-template-columns:1fr}.cards{grid-template-columns:1fr 1fr}body{padding-top:16px}.control{gap:12px}select{max-width:100%}.control>*{min-width:0}}
+@media print{.scroll{overflow:visible;max-height:none}button{display:none}th{position:static;background:white;color:var(--ink)}tr{break-inside:avoid}}
+</style>
+</head>
+<body>
+<header><span>Predictive battery dispatch</span><span>Interactive supplement &nbsp; / &nbsp; Yeoneung Kim</span></header>
+<main>
+<h1>Which meters recover a control fee?</h1>
+<p>Compare activating predictive dispatch on every meter with choosing meters from earlier calibration results. The controller competes with a locally calibrated rule on the same simulated battery.</p>
+<div class="control">
+<label for="panel">Evaluation panel<select id="panel"><option value="extra">Portugal · 35 additional meters</option><option value="index">Germany · 49 industrial profiles</option></select></label>
+<label for="case">Price and excess charge<select id="case"></select></label>
+<label for="fee">Monthly fee <output for="fee" id="cost"></output><input type="range" min="0" max="200" step="1" value="50" id="fee"></label>
+</div>
+<p id="design"></p>
+<div class="cards" aria-live="polite">
+<div><span>Universal net / month</span><b id="all"></b></div>
+<div><span>Screened net / month</span><b id="screen"></b></div>
+<div><span>Selected by calibration</span><b id="selected"></b></div>
+<div><span>Recover fee in test</span><b id="covered"></b></div>
+</div>
+<p class="standfirst" id="readout"></p>
+<div class="flex"><h2>Monthly results by meter</h2><div><button id="sort">Sort by meter ID</button> <button id="save">Export CSV</button></div></div>
+<p class="muted" id="scale"></p>
+<div class="scroll" tabindex="0" role="region" aria-label="Meter outcomes. Scroll to view all rows.">
+<table><thead><tr><th>Meter</th><th>Calibration (€)</th><th>Test (€)</th><th>Test less fee (€)</th><th class="gauge">Loss &nbsp; / &nbsp; gain</th><th>Decision</th></tr></thead><tbody id="rows"></tbody></table>
+</div>
+<h2>Reading the results</h2>
+<p class="standfirst">Calibration and test gains equal rule cost minus planner cost before the fee, including modeled energy and tariff charges, wear and inventory credit. A fee is recovered when the test gain strictly exceeds it. The screen selects a meter when its calibration gain strictly exceeds the fee. A skipped meter retains the rule and contributes zero to screened net gain. Decisions use unrounded values.</p>
+<p class="standfirst">The service fee is hypothetical. The slider changes the fee and adoption decision while holding dispatch fixed. Both panels use measured loads with simulated storage. The modeled rates do not establish individual contracts. The seven development meters are outside these two screening comparisons.</p>
+</main>
+<footer>When does predictive battery dispatch pay for itself? The roles of tariff timing, load uncertainty and rule calibration<br>Yeoneung Kim · Department of Industrial Engineering, Yonsei University<br>Replication data from analysis/fee_by_site.csv and analysis/industry_screen.csv. See the numerical supplement, Sections S3 and S6. This file works offline.</footer>
+<script id="dataset" type="application/json">@@DATA@@</script>
+<script>
+"use strict";
+const el=id=>document.getElementById(id), data=JSON.parse(el('dataset').textContent);
+const names={extra:{da2022:'DE-LU 2022',da2024:'DE-LU 2024',flat:'Flat price',tou20:'TOU spread €0.20/kWh',tou30:'TOU spread €0.30/kWh',irish:'Irish three-band schedule'},index:{matched:'Exposure-matched rate',uniform:'Uniform rate · €0.15/kWh',energy:'Energy only'}};
+const eur=new Intl.NumberFormat('en-IE',{style:'currency',currency:'EUR'});
+let byId=false, result=[];
+function setup(){
+ const key=el('panel').value;
+ el('case').replaceChildren(...Object.entries(names[key]).map(([k,name])=>new Option(name,k)));
+ el('design').textContent=key==='extra'?'All six schedules include the matched excess charge. Calibration covers April–September 2013 and evaluation covers April–September 2014. DE-LU prices are transferred from the indicated year, with the preceding price year used for calibration.':'Prices align with the 2016 or 2017 load year. Calibration covers June–July and evaluation covers August–November. The two years contain different plants.';
+ update();
+}
+function update(){
+ const fee=+el('fee').value, key=el('panel').value, scenario=el('case').value;
+ el('cost').textContent='€'+fee;
+ result=data[key][scenario].map(([id,v,t])=>({id,v,t,net:t-fee,chosen:v>fee,paid:t>fee}));
+ result.sort((a,b)=>byId?a.id.localeCompare(b.id):b.net-a.net);
+ const n=result.length,selected=result.filter(r=>r.chosen),covered=result.filter(r=>r.paid),hits=selected.filter(r=>r.paid).length;
+ for(const [name,arr] of [['all',result],['screen',selected]]){
+  const v=arr.reduce((s,r)=>s+r.net,0)/n;
+  el(name).textContent=eur.format(v);
+  el(name).className=v<0?'negative':'positive';
+ }
+ el('selected').textContent=selected.length+' / '+n;
+ el('covered').textContent=covered.length+' / '+n;
+ el('readout').textContent='Both net amounts average all '+n+' meters. Of '+selected.length+' selected, '+hits+' recover the fee. The screen misses '+(covered.length-hits)+' profitable upgrades.';
+ const bound=Math.max(1,...result.map(r=>Math.abs(r.net)));
+ el('scale').textContent='Test less fee assumes activation at each meter. The center line marks zero. The bar scale extends to ±'+eur.format(bound)+'.';
+ el('rows').replaceChildren();
+ for(const r of result){
+  const tr=el('rows').insertRow();
+  for(const v of [r.id,r.v.toFixed(2),r.t.toFixed(2),r.net.toFixed(2)]) tr.insertCell().textContent=v;
+  tr.cells[3].className=r.net<0?'negative':'positive';
+  const track=document.createElement('div'),bar=document.createElement('i');
+  track.className='track';bar.className=r.net<0?'left':'';
+  bar.style.width=(50*Math.abs(r.net)/bound)+'%';
+  bar.style.left=(50+50*Math.min(0,r.net)/bound)+'%';
+  track.append(bar);tr.insertCell().append(track);
+  tr.insertCell().textContent=r.chosen?(r.paid?'Select · covers':'Select · short'):(r.paid?'Skip · missed':'Skip');
+ }
+}
+el('panel').onchange=setup;el('case').onchange=update;el('fee').oninput=update;
+el('sort').onclick=()=>{byId=!byId;el('sort').textContent=byId?'Sort by net gain':'Sort by meter ID';update();};
+el('save').onclick=()=>{
+ const a=document.createElement('a'), p=el('panel').value,k=el('case').value,f=el('fee').value;
+ const rows=['panel,scenario,meter,calibration_eur,test_eur,fee_eur,net_eur,selected,covered,screen_net_eur',...result.map(r=>[p,k,r.id,r.v,r.t,f,r.net,+r.chosen,+r.paid,r.chosen?r.net:0].join(','))];
+ const url=URL.createObjectURL(new Blob([rows.join('\r\n')],{type:'text/csv;charset=utf-8'}));
+ a.href=url;a.download='fees_'+p+'_'+k+'_'+f+'.csv';a.click();setTimeout(()=>URL.revokeObjectURL(url),3000);
+};
+setup();
+</script>
+</body>
+</html>

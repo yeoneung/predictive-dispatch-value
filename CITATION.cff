@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "Please cite this software when using the experiment code or numerical results."
-title: "Predictive battery dispatch under electricity tariffs"
+title: "When does predictive battery dispatch pay for itself? The roles of tariff timing, load uncertainty and rule calibration"
 type: software
 authors:
   - family-names: Kim

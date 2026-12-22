@@ -1,0 +1,3 @@
+Interactive supplement. Which meters recover a control fee?
+
+Change the panel, tariff and monthly fee to compare universal activation of predictive dispatch with activation based on earlier calibration gains. The display reports monthly net gain per eligible meter, fee coverage and missed opportunities for 35 Portuguese meters or 49 German industrial profiles. Each row shows the result of applying the hypothetical fee to the observed test-period cost difference. The HTML file runs locally in a browser with JavaScript enabled and offers a CSV export of the selected scenario.
