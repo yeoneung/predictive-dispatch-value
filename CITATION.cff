@@ -7,5 +7,5 @@ authors:
     given-names: Yeoneung
     affiliation: "Department of Industrial Engineering, Yonsei University"
     email: yeoneung@yonsei.ac.kr
-repository-code: "https://github.com/yeoneung/rvpinn"
+repository-code: "https://github.com/yeoneung/predictive-dispatch-value"
 license: MIT
